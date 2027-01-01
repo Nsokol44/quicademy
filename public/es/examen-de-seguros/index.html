@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Free insurance licensing exam study hub for all 50 states, DC and US territories. Property & Casualty and Life & Health study materials, state law guides, free practice tests — in English and Spanish. Centro gratuito de estudio para exámenes de seguros en los 50 estados." />
+<meta name="keywords" content="insurance exam practice test, property and casualty exam, life and health insurance exam, Tennessee P&C exam, examen de seguros, licencia de seguros por estado" />
+<title>Exámenes de Seguros por Estado — Propiedad, Responsabilidad Civil, Vida y Salud | Quicademy</title>
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Quicademy Insurance Exam Hub","description":"State-by-state Property & Casualty and Life & Health insurance licensing exam study materials in English and Spanish.","inLanguage":["en","es"]}
+</script>
+<style>
+  :root{
+    --bg:#f4f6f3; --panel:#ffffff; --panel2:#eef2ee; --ink:#14201c; --muted:#5a6b64; --line:#d5ddd7;
+    --navy:#12312b; --teal:#0e7a66; --teal-dark:#0a5c4e; --amber:#e8a317; --amber-soft:#fdf0d3; --red:#b3402e;
+    --tile:#dce8e2; --tile-hover:#0e7a66; --shadow:0 10px 30px rgba(18,49,43,.14);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1714; --panel:#182420; --panel2:#1e2e28; --ink:#eef4f0; --muted:#a7bab1; --line:#2e423a; --navy:#0b201b; --tile:#24382f; --amber-soft:#3a2f14; --shadow:0 10px 30px rgba(0,0,0,.4); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--teal-dark)} @media(prefers-color-scheme:dark){a{color:#5ec9b2}}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px 56px}
+  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.01em}
+  h2{font-size:clamp(1.55rem,3.4vw,2.2rem);margin:0 0 8px}
+  h3{font-size:1.12rem;margin:0 0 6px}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted)}
+  /* Top controls */
+  .topbar{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+  .topbar-in{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .brand{font-family:"Archivo",sans-serif;font-weight:900;font-size:1.05rem;letter-spacing:.01em}
+  .brand span{color:var(--amber)}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .seg{display:flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:3px}
+  .seg button{border:0;background:transparent;color:#fff;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:2.25rem}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+  .seg.amber button[aria-pressed="true"]{background:var(--amber);color:#231a02}
+  /* Hero */
+  .hero{padding:34px 0 8px}
+  .hero h1{font-size:clamp(2rem,5.4vw,3.4rem);font-weight:900;margin:0 0 12px;max-width:19ch}
+  .hero h1 em{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-weight:700;color:var(--teal)}
+  .hero .lede{font-size:1.13rem;max-width:68ch;color:var(--muted)}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+  .stat b{display:block;font-family:"Archivo",sans-serif;font-size:1.35rem}
+  .stat span{font-size:.85rem;color:var(--muted)}
+  /* Sections */
+  section{margin-top:38px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  /* Map */
+  .map-head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end;margin-bottom:6px}
+  .searchbox{display:flex;gap:8px;flex-wrap:wrap}
+  .searchbox input{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:9px 12px;font-size:1rem;min-width:min(260px,72vw)}
+  .map-wrap{position:relative;margin-top:10px}
+  .usmap{width:100%;height:auto;display:block}
+  .state-path{fill:var(--tile);stroke:var(--panel);stroke-width:1.2;stroke-linejoin:round;cursor:pointer;transition:fill .15s ease}
+  .state-path:hover,.state-path:focus-visible{fill:var(--tile-hover);outline:none}
+  .state-path.selected{fill:var(--navy)}
+  .state-path.verified{stroke:var(--amber);stroke-width:2.2}
+  .state-label{font-family:"Archivo",sans-serif;font-weight:800;font-size:12.5px;fill:var(--ink);text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+  .state-label.on-dark{fill:#fff;stroke:rgba(18,49,43,.35)}
+  .callout-line{stroke:var(--muted);stroke-width:1;pointer-events:none}
+  .callout-dot{fill:var(--muted);pointer-events:none}
+  .callout{cursor:pointer}
+  .callout text{font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;fill:var(--ink)}
+  .callout .code{fill:var(--teal-dark)}
+  @media(prefers-color-scheme:dark){.callout .code{fill:#5ec9b2}}
+  .callout:hover text,.callout:focus-visible text{fill:var(--teal-dark)}
+  .callout.selected text{fill:var(--navy);text-decoration:underline}
+  @media(prefers-color-scheme:dark){.callout.selected text{fill:#fff}}
+  .map-tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;font-family:"Archivo",sans-serif;font-weight:800;font-size:.9rem;padding:6px 11px;border-radius:9px;box-shadow:var(--shadow);opacity:0;transform:translate(-50%,-130%);transition:opacity .12s ease;white-space:nowrap;z-index:6}
+  .map-tip.show{opacity:1}
+  .terr-head{font-family:"Archivo",sans-serif;font-weight:800;font-size:1rem;margin:16px 0 8px}
+  .terr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+  .terr-card{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--panel2);border:1.5px solid var(--line);border-radius:12px;padding:12px 10px 10px;cursor:pointer;color:var(--ink);font-family:"Archivo",sans-serif}
+  .terr-card svg{width:100%;max-width:130px;height:56px}
+  .terr-card .terr-shape{fill:var(--tile);stroke:var(--teal);stroke-width:1.4;stroke-linejoin:round;transition:fill .15s ease}
+  .terr-card:hover .terr-shape,.terr-card:focus-visible .terr-shape{fill:var(--tile-hover)}
+  .terr-card.selected{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .terr-card.selected .terr-shape{fill:#fff;stroke:var(--amber)}
+  .terr-card .tname{font-weight:800;font-size:.9rem;text-align:center;line-height:1.25}
+  .terr-card .tcode{font-size:.75rem;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+  .terr-card.selected .tcode{color:var(--amber)}
+  .map-legend{display:flex;flex-wrap:wrap;gap:16px;font-size:.88rem;color:var(--muted);margin-top:12px}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--amber);margin-right:5px}
+  /* Detail */
+  .detail{border-top:6px solid var(--amber)}
+  .detail-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+  @media(max-width:760px){.detail-grid{grid-template-columns:1fr}}
+  .badge{display:inline-block;background:var(--amber-soft);color:#7a5a00;border:1px solid var(--amber);font-weight:700;font-size:.8rem;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+  @media(prefers-color-scheme:dark){.badge{color:#ffd97a}}
+  .factlist{list-style:none;margin:0;padding:0}
+  .factlist li{padding:9px 0;border-bottom:1px solid var(--line)}
+  .factlist li:last-child{border-bottom:0}
+  .factlist b{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .checklist{list-style:none;margin:8px 0 0;padding:0}
+  .checklist li{padding:7px 0 7px 28px;position:relative;border-bottom:1px solid var(--line)}
+  .checklist li:last-child{border-bottom:0}
+  .checklist li::before{content:"";position:absolute;left:2px;top:11px;width:13px;height:13px;border:2px solid var(--teal);border-radius:4px}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800;font-size:.95rem;cursor:pointer;text-decoration:none;min-height:2.75rem}
+  .btn:hover{background:var(--teal-dark)}
+  .btn.ghost{background:transparent;color:var(--teal-dark);border:1.5px solid var(--teal)}
+  @media(prefers-color-scheme:dark){.btn.ghost{color:#5ec9b2}}
+  /* Modules */
+  .modules{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+  .module{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .module .num{font-family:"Archivo",sans-serif;font-weight:900;color:var(--amber);font-size:1.5rem;line-height:1}
+  .module ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:.94rem}
+  .module li{margin:3px 0}
+  .module strong{color:var(--ink)}
+  /* Two col explainer */
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:760px){.twocol{grid-template-columns:1fr}}
+  .vs{border-radius:14px;padding:18px;border:1px solid var(--line);background:var(--panel)}
+  .vs.national{border-top:6px solid var(--teal)} .vs.state{border-top:6px solid var(--amber)}
+  /* Resources */
+  .resources{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:14px;margin-top:14px}
+  .res{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column}
+  .res .tag{font-size:.75rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal)}
+  .res p{color:var(--muted);font-size:.94rem;flex:1}
+  .res a{font-weight:800}
+  /* Quiz */
+  .quiz-q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+  .quiz-q fieldset{border:0;margin:0;padding:0}
+  .quiz-q legend{font-weight:700;padding:0;margin-bottom:8px}
+  .opt{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border:1px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer;min-height:2.75rem}
+  .opt input{margin-top:4px;width:18px;height:18px;flex:none}
+  .opt.correct{border-color:var(--teal);background:var(--panel2)}
+  .opt.wrong{border-color:var(--red)}
+  .feedback{font-size:.93rem;margin-top:8px;display:none}
+  .feedback.show{display:block}
+  .scorebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+  /* Directory */
+  .dir{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px;margin-top:14px}
+  .dir button{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:9px 10px;text-align:left;font-size:.92rem;cursor:pointer;min-height:2.75rem}
+  .dir button:hover{border-color:var(--teal)}
+  .dir button small{color:var(--muted);font-weight:700}
+  footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<link rel="canonical" href="https://quicademy.com/es/examen-de-seguros" />
+<link rel="alternate" hreflang="en" href="https://quicademy.com/insurance-exam" />
+<link rel="alternate" hreflang="es" href="https://quicademy.com/es/examen-de-seguros" />
+<link rel="alternate" hreflang="x-default" href="https://quicademy.com/insurance-exam" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Quicademy" />
+<meta property="og:title" content="Insurance Exam Study Hub by State — P&C and Life & Health | Quicademy" />
+<meta property="og:description" content="Free insurance licensing exam study hub for all 50 states, DC and US territories. Property & Casualty and Life & Health study materials, state law guides, free practice tests — in English and Spanish." />
+<meta property="og:url" content="https://quicademy.com/es/examen-de-seguros" />
+<meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Quicademy","item":"https://quicademy.com/"},{"@type":"ListItem","position":2,"name":"Insurance Exam Hub","item":"https://quicademy.com/insurance-exam"}]}</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="brand">QUICADEMY <span>•</span> <span data-i18n="brandSub">Insurance Exam Hub</span></div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Exam line">
+        <button type="button" id="linePC" aria-pressed="true" data-i18n="linePC">Property &amp; Casualty</button>
+        <button type="button" id="lineLH" aria-pressed="false" data-i18n="lineLH">Life &amp; Health</button>
+      </div>
+      <div class="seg amber" role="group" aria-label="Language / Idioma">
+        <button type="button" id="langEN" aria-pressed="true">EN</button>
+        <button type="button" id="langES" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <h1 data-i18n-html="heroTitle">Pass your insurance exam, <em>state by state.</em></h1>
+    <p class="lede" data-i18n="heroLede">Pick your state on the map. Study the national concepts that are the same everywhere, then add your state's own laws — the part that actually changes from state to state. Free practice tests and study guides included, in English or Spanish.</p>
+    <div class="stats">
+      <div class="stat"><b>56</b><span data-i18n="stat1">states, DC &amp; territories</span></div>
+      <div class="stat"><b>2</b><span data-i18n="stat2">exam lines: P&amp;C and Life &amp; Health</span></div>
+      <div class="stat"><b>2</b><span data-i18n="stat3">languages: English &amp; Spanish</span></div>
+      <div class="stat"><b data-i18n="stat4b">Free</b><span data-i18n="stat4">practice tests linked below</span></div>
+    </div>
+  </header>
+
+  <!-- MAP -->
+  <section aria-labelledby="mapH">
+    <div class="panel">
+      <div class="map-head">
+        <div>
+          <h2 id="mapH" data-i18n="mapTitle">1 · Choose your state</h2>
+          <p class="muted" data-i18n="mapSub">Hover a state and it pops out. Click it to load its exam page below. Small states and territories sit in the bottom row so nothing gets lost.</p>
+        </div>
+        <div class="searchbox">
+          <label class="sr-only" for="stateSearch" data-i18n="searchLabel">Search for a state</label>
+          <input id="stateSearch" type="search" list="stateList" data-i18n-ph="searchPh" placeholder="Search a state — e.g. Tennessee" />
+          <datalist id="stateList"></datalist>
+          <button class="btn" type="button" id="searchGo" data-i18n="searchGo">Go</button>
+        </div>
+      </div>
+      <div class="map-wrap" id="mapWrap">
+        <svg class="usmap" id="usMap" viewBox="0 0 960 580" role="group" aria-label="Map of the United States with real state boundaries"></svg>
+        <div class="map-tip" id="mapTip" aria-hidden="true"></div>
+      </div>
+      <p class="terr-head" id="terrHead" data-i18n="terrHead">U.S. territories — real island outlines, tap to open</p>
+      <div class="terr-grid" id="terrGrid"></div>
+      <div class="map-legend">
+        <span><span class="dot"></span><span data-i18n="legendVerified">State page fully verified (Tennessee)</span></span>
+        <span data-i18n="legendTerr">Real state boundaries · Alaska, Hawaii &amp; Puerto Rico shown as insets · small Northeast states labelled at right</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATE DETAIL -->
+  <section aria-labelledby="detailH">
+    <div class="panel detail" id="detailPanel">
+      <span class="badge" id="detailBadge"></span>
+      <h2 id="detailH"></h2>
+      <p class="muted" id="detailIntro"></p>
+      <p id="researchNote" style="display:none;background:var(--amber-soft);border:1px solid var(--amber);border-radius:10px;padding:10px 12px;font-size:.93rem"></p>
+      <div class="detail-grid">
+        <div>
+          <h3 data-i18n="detailFactsH">Exam facts</h3>
+          <ul class="factlist" id="factList"></ul>
+        </div>
+        <div>
+          <h3 data-i18n="detailCheckH">What to study for the state section</h3>
+          <ul class="checklist" id="checkList"></ul>
+          <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn" href="#national" data-i18n="btnNational">Study the national material</a>
+            <a class="btn ghost" href="#resources" data-i18n="btnFree">Free supplements</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NATIONAL VS STATE -->
+  <section aria-labelledby="vsH">
+    <h2 id="vsH" data-i18n="vsTitle">2 · What transfers — and what doesn't</h2>
+    <p class="muted" data-i18n="vsSub">Every licensing exam has two parts. Knowing which part you're studying saves you from learning the wrong state's rules.</p>
+    <div class="twocol">
+      <div class="vs national">
+        <h3 data-i18n="vsNatH">National section — same everywhere</h3>
+        <p data-i18n="vsNatP">Product knowledge, policy provisions, underwriting and insurance terms are the same subject matter in every state. That's why general practice tests work no matter where you'll test — most of your studying transfers.</p>
+      </div>
+      <div class="vs state">
+        <h3 data-i18n="vsStateH">State section — your state only</h3>
+        <p data-i18n="vsStateP">This tests your state's insurance code: licensing rules, the commissioner's authority, unfair trade practices and state-specific policy requirements. Time limits, notice periods and policy forms differ by state — and generic material can be thin here, so always pair it with your state's official exam content outline.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NATIONAL MATERIAL -->
+  <section id="national" aria-labelledby="natH">
+    <h2 id="natH"></h2>
+    <p class="muted" id="natSub"></p>
+    <div class="modules" id="modules"></div>
+  </section>
+
+  <!-- TENNESSEE SPOTLIGHT -->
+  <section aria-labelledby="tnH">
+    <div class="panel" style="border-top:6px solid var(--teal)">
+      <h2 id="tnH" data-i18n="tnTitle">Tennessee, worked in full</h2>
+      <p data-i18n="tnIntro">Tennessee is this hub's fully verified page — every number below comes from the Tennessee candidate handbook material behind Quicademy's Tennessee P&amp;C study book. Use it as the model for what a complete state page looks like.</p>
+      <div class="detail-grid">
+        <ul class="factlist">
+          <li><b data-i18n="tnF1k">Exams</b><span data-i18n="tnF1">Property and Casualty are two separate exams in Tennessee — not one combined test.</span></li>
+          <li><b data-i18n="tnF2k">Property exam</b><span data-i18n="tnF2">68 scored questions · 1 hour 45 minutes</span></li>
+          <li><b data-i18n="tnF3k">State law weight</b><span data-i18n="tnF3">Tennessee law makes up 18 of the 68 scored questions on each exam.</span></li>
+          <li><b data-i18n="tnF4k">Cost</b><span data-i18n="tnF4">$80 for the pair of exams, through Pearson VUE.</span></li>
+        </ul>
+        <div>
+          <h3 data-i18n="tnCheckH">Tennessee state-section topics</h3>
+          <ul class="checklist" id="tnCheck"></ul>
+          <p class="muted" style="margin-top:12px;font-size:.92rem" data-i18n="tnNote">One rule students mix up: for commercial policies, cancellation takes effect at least 10 days after mailing — the 60-day figure belongs to nonrenewal, not cancellation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resH">
+    <h2 id="resH" data-i18n="resTitle">3 · Free supplements — extra practice alongside Quicademy</h2>
+    <p class="muted" data-i18n="resSub">Start free for the national concepts. For the state-law portion, add material written for your state — free tests are a good start, but their state-law questions are generic.</p>
+    <div class="resources" id="resourceGrid"></div>
+    <div class="panel" style="margin-top:14px">
+      <h3 data-i18n="paidH">Worth knowing about paid options</h3>
+      <p class="muted" style="margin:0" data-i18n="paidP">Pearson VUE's own practice tests ($19.95) are the closest match to the real exam's format, because Pearson VUE writes the real thing. Kaplan offers free samples, on-demand webinars, state-specific QuickSheets and a short Life &amp; Health readiness quiz with explanations.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section aria-labelledby="quizH">
+    <h2 id="quizH" data-i18n="quizTitle">4 · Try it: national-concepts practice questions</h2>
+    <p class="muted" data-i18n="quizSub">These cover concepts tested the same way in every state. Pick an answer and check it — explanations appear right away.</p>
+    <div id="quiz"></div>
+    <div class="scorebar">
+      <button class="btn" type="button" id="checkAll" data-i18n="checkAll">Check all answers</button>
+      <strong id="scoreText" aria-live="polite"></strong>
+    </div>
+  </section>
+
+  <!-- STUDY PLAN -->
+  <section aria-labelledby="planH">
+    <h2 id="planH" data-i18n="planTitle">A simple 7-day study plan</h2>
+    <div class="modules" id="planGrid"></div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section aria-labelledby="dirH">
+    <h2 id="dirH" data-i18n="dirTitle">All states &amp; territories A–Z</h2>
+    <p class="muted" data-i18n="dirSub">Every jurisdiction, listed for anyone who'd rather tap a name than a map tile — and so search engines can find each state's page.</p>
+    <div class="dir" id="directory"></div>
+  </section>
+
+  <footer>
+    <p data-i18n="foot1">Quicademy Insurance Exam Hub — study material for the national sections applies in every state; state-law details change, so confirm anything that decides your exam against your state's official candidate handbook and department of insurance before you test.</p>
+    <p data-i18n="foot2">User-made flashcard sets and uploaded study guides (Quizlet, Scribd, Docsity) aren't vetted — treat them as practice, not authority.</p>
+  </footer>
+</div>
+
+<script>
+/* ============ DATA ============ */
+var STATES = [
+ ["AK","Alaska",0,0,0],["ME","Maine",11,0,0],
+ ["WA","Washington",0,1,0],["ID","Idaho",1,1,0],["MT","Montana",2,1,0],["ND","North Dakota",3,1,0],["MN","Minnesota",4,1,0],["WI","Wisconsin",5,1,0],["MI","Michigan",6,1,0],["NY","New York",9,1,0],["VT","Vermont",10,1,0],["NH","New Hampshire",11,1,0],
+ ["OR","Oregon",0,2,0],["NV","Nevada",1,2,0],["WY","Wyoming",2,2,0],["SD","South Dakota",3,2,0],["IA","Iowa",4,2,0],["IL","Illinois",5,2,0],["IN","Indiana",6,2,0],["OH","Ohio",7,2,0],["PA","Pennsylvania",8,2,0],["NJ","New Jersey",9,2,0],["CT","Connecticut",10,2,0],["MA","Massachusetts",11,2,0],
+ ["CA","California",0,3,0],["UT","Utah",1,3,0],["CO","Colorado",2,3,0],["NE","Nebraska",3,3,0],["MO","Missouri",4,3,0],["KY","Kentucky",5,3,0],["WV","West Virginia",6,3,0],["VA","Virginia",7,3,0],["MD","Maryland",8,3,0],["DE","Delaware",10,3,0],["RI","Rhode Island",11,3,0],
+ ["AZ","Arizona",1,4,0],["NM","New Mexico",2,4,0],["KS","Kansas",3,4,0],["AR","Arkansas",4,4,0],["TN","Tennessee",5,4,1],["NC","North Carolina",6,4,0],["SC","South Carolina",7,4,0],["DC","District of Columbia",8,4,1],
+ ["OK","Oklahoma",3,5,0],["LA","Louisiana",4,5,0],["MS","Mississippi",5,5,0],["AL","Alabama",6,5,0],["GA","Georgia",7,5,0],
+ ["HI","Hawaii",0,6,0],["TX","Texas",3,6,0],["FL","Florida",8,6,0],
+ ["GU","Guam",0,7,1],["AS","American Samoa",1,7,1],["MP","Northern Mariana Islands",2,7,1],["PR","Puerto Rico",9,7,1],["VI","U.S. Virgin Islands",10,7,1]
+];
+var TN_TOPICS_EN = ["Licensing rules & who must be licensed","Insurance definitions used in Tennessee law","Unfair trade practices","The Commissioner's duties & authority","Property only: the Fair Value Statute","Casualty only: financial responsibility laws & auto cancellation rules"];
+var TN_TOPICS_ES = ["Reglas de licencias y quién debe tener licencia","Definiciones de seguros en la ley de Tennessee","Prácticas comerciales desleales","Deberes y autoridad del Comisionado","Solo Propiedad: el Estatuto de Valor Justo (Fair Value Statute)","Solo Responsabilidad Civil: leyes de responsabilidad financiera y cancelación de auto"];
+var GENERIC_TOPICS_EN = ["Licensing rules & who must be licensed","Insurance definitions in state law","Unfair trade practices","The Commissioner's / Director's duties & authority","State-specific policy requirements, notice periods & forms","Your state's official exam content outline — study its state section line by line"];
+var GENERIC_TOPICS_ES = ["Reglas de licencias y quién debe tener licencia","Definiciones de seguros en la ley estatal","Prácticas comerciales desleales","Deberes y autoridad del Comisionado / Director","Requisitos de póliza, plazos de aviso y formularios propios del estado","El temario oficial del examen de tu estado: estudia su sección estatal línea por línea"];
+
+var MODULES = {
+ pc: {
+  en: { title:"Quicademy national Property & Casualty material — your main study path", sub:"Quicademy's eight core modules are the primary route through this hub. Master these first; they carry most of the exam in all 50 states. Everything else on this page supplements them.",
+   items:[
+    ["Insurance basics","<strong>Risk</strong>, peril & hazard|Insurable interest|Indemnity — being made whole, not profiting"],
+    ["Policy structure","Declarations, insuring agreement, conditions & exclusions|Endorsements & riders|Named vs. open perils"],
+    ["Property coverage","Dwelling & homeowners forms|Actual cash value vs. replacement cost|Coinsurance"],
+    ["Casualty & liability","Negligence & legal liability|Limits: split vs. combined single|Defense costs"],
+    ["Auto insurance","Liability, collision & comprehensive|Uninsured motorist coverage|No-fault basics"],
+    ["Commercial lines","Commercial property & general liability|Business owners policies (BOP)|Workers' compensation"],
+    ["Underwriting & rating","Applications & risk selection|Rating factors|Binders & proof of coverage"],
+    ["Federal & shared rules","Fair Credit Reporting basics|Privacy & fraud rules|Then: add your state section"] ]},
+  es: { title:"Material nacional Quicademy de Propiedad y Responsabilidad Civil — tu ruta principal de estudio", sub:"Los ocho módulos centrales de Quicademy son la ruta principal de este centro. Domínalos primero; son la mayor parte del examen en los 50 estados. Todo lo demás en esta página los complementa.",
+   items:[
+    ["Fundamentos del seguro","<strong>Riesgo</strong>, peligro y azar|Interés asegurable|Indemnización: quedar como antes, sin ganar de más"],
+    ["Estructura de la póliza","Declaraciones, acuerdo de seguro, condiciones y exclusiones|Endosos y cláusulas adicionales|Riesgos nombrados vs. todo riesgo"],
+    ["Cobertura de propiedad","Formularios de vivienda y propietarios|Valor real en efectivo vs. costo de reposición|Coseguro"],
+    ["Responsabilidad civil","Negligencia y responsabilidad legal|Límites divididos vs. límite único combinado|Costos de defensa"],
+    ["Seguro de auto","Responsabilidad, colisión y cobertura amplia|Conductor sin seguro|Fundamentos de no-fault"],
+    ["Líneas comerciales","Propiedad comercial y responsabilidad general|Pólizas para dueños de negocio (BOP)|Compensación laboral"],
+    ["Suscripción y tarifas","Solicitudes y selección de riesgos|Factores de tarifa|Binders y prueba de cobertura"],
+    ["Reglas federales y comunes","Fundamentos de informes de crédito justos|Privacidad y fraude|Después: agrega la sección de tu estado"] ]}
+ },
+ lh: {
+  en: { title:"Quicademy national Life & Health material — your main study path", sub:"Quicademy's eight core modules are the primary route through this hub. Master these first; they carry most of the exam in all 50 states. Everything else on this page supplements them.",
+   items:[
+    ["Life insurance basics","Purpose of life insurance|Insurable interest|Term vs. permanent — the core split"],
+    ["Life policies","Whole, universal & variable life|Policy riders|Suicide & incontestability clauses"],
+    ["Annuities","Fixed vs. variable|Immediate vs. deferred|Accumulation & payout periods"],
+    ["Beneficiaries & settlement","Primary & contingent beneficiaries|Settlement options|Policy loans & withdrawals"],
+    ["Health insurance basics","How health coverage pays: deductibles, copays, coinsurance|Managed care: HMO, PPO|Eligibility & enrollment"],
+    ["Health policies","Major medical|Disability income|Long-term care basics"],
+    ["Group & government programs","Group vs. individual coverage|Medicare parts A–D basics|Medicaid & COBRA basics"],
+    ["Underwriting & delivery","Applications & medical information|Field underwriting|Policy delivery & free-look — then add your state section"] ]},
+  es: { title:"Material nacional Quicademy de Vida y Salud — tu ruta principal de estudio", sub:"Los ocho módulos centrales de Quicademy son la ruta principal de este centro. Domínalos primero; son la mayor parte del examen en los 50 estados. Todo lo demás en esta página los complementa.",
+   items:[
+    ["Fundamentos de vida","Propósito del seguro de vida|Interés asegurable|Temporal vs. permanente: la división clave"],
+    ["Pólizas de vida","Vida entera, universal y variable|Cláusulas adicionales|Cláusulas de suicidio e incontestabilidad"],
+    ["Anualidades","Fijas vs. variables|Inmediatas vs. diferidas|Períodos de acumulación y pago"],
+    ["Beneficiarios y liquidación","Beneficiarios primarios y contingentes|Opciones de liquidación|Préstamos y retiros de la póliza"],
+    ["Fundamentos de salud","Cómo paga la cobertura: deducibles, copagos, coseguro|Atención administrada: HMO, PPO|Elegibilidad e inscripción"],
+    ["Pólizas de salud","Gastos médicos mayores|Ingreso por discapacidad|Fundamentos de cuidado a largo plazo"],
+    ["Programas grupales y públicos","Cobertura grupal vs. individual|Fundamentos de Medicare partes A–D|Fundamentos de Medicaid y COBRA"],
+    ["Suscripción y entrega","Solicitudes e información médica|Suscripción de campo|Entrega de la póliza y período de revisión gratuita — luego agrega tu estado"] ]}
+ }
+};
+
+var RESOURCES = [
+ {tag:{en:"Free practice test",es:"Examen de práctica gratis"}, name:"Prometric",
+  en:"Free Life, Health and Property/Casualty practice tests. Questions aren't state-specific — ideal for the national section.",
+  es:"Exámenes de práctica gratis de Vida, Salud y Propiedad/Responsabilidad Civil. Las preguntas no son específicas por estado: ideales para la sección nacional.",
+  url:"https://www.prometric.com/insurance-practice-test/"},
+ {tag:{en:"Free practice test",es:"Examen de práctica gratis"}, name:"Tests.com",
+  en:"A free 50-question Life & Health practice exam and a free Property & Casualty exam, plus free flashcards and a health insurance study guide.",
+  es:"Un examen de práctica gratis de 50 preguntas de Vida y Salud y otro de Propiedad y Responsabilidad Civil, además de tarjetas de estudio y una guía de salud gratis.",
+  url:"https://www.tests.com/practice/life-and-health-insurance-agent-practice-test"},
+ {tag:{en:"Free practice test",es:"Examen de práctica gratis"}, name:"Mometrix",
+  en:"A free Life & Health practice exam with answer explanations, so you learn why each answer is right.",
+  es:"Un examen de práctica gratis de Vida y Salud con explicaciones de las respuestas, para aprender por qué cada respuesta es correcta.",
+  url:"https://www.mometrix.com/academy/life-health-practice-test/"},
+ {tag:{en:"Free study material",es:"Material de estudio gratis"}, name:"PassMasters",
+  en:"A free life insurance practice quiz and study materials to build the basics before timed practice.",
+  es:"Una prueba de práctica gratis de seguro de vida y materiales de estudio para afianzar lo básico antes de practicar con tiempo.",
+  url:"https://passmasters.com/article/insurance/free-life-insurance-exam-prep/"},
+ {tag:{en:"Free study guide",es:"Guía de estudio gratis"}, name:"JustInsurance",
+  en:"A free Life & Health study guide — no email needed. Universal concepts, a glossary, state-by-state breakdowns, 10 practice questions and a 7-day study plan.",
+  es:"Una guía de estudio gratis de Vida y Salud, sin necesidad de correo. Conceptos universales, glosario, desglose por estado, 10 preguntas de práctica y un plan de 7 días.",
+  url:"https://justinsuranceco.com/study-guide"},
+ {tag:{en:"Free flashcards",es:"Tarjetas gratis"}, name:"Quizlet",
+  en:"User-made insurance flashcard sets, including a 259-term Property and Casualty set. Great for terms — but user-made, so confirm key facts against the official outline.",
+  es:"Juegos de tarjetas creados por usuarios, incluido uno de 259 términos de Propiedad y Responsabilidad Civil. Útiles para términos, pero al ser de usuarios, confirma los datos clave con el temario oficial.",
+  url:"https://quizlet.com/133271900/insurance-exam-practice-exam-questions-and-answers-flash-cards/"},
+ {tag:{en:"Tennessee · Free quiz",es:"Tennessee · Prueba gratis"}, name:"Wayground — Tennessee P&C Laws",
+  en:"Free quizzes on Tennessee Property and Casualty laws. For other states, pair free quizzes like these with your own state's outline.",
+  es:"Pruebas gratis sobre las leyes de Propiedad y Responsabilidad Civil de Tennessee. Para otros estados, combina pruebas como estas con el temario de tu estado.",
+  url:"https://wayground.com/admin/quiz/68ed0f9d623e3ce03331df9d/tennessee-property-and-casualty-insurance-laws-quiz"},
+ {tag:{en:"How exams are built",es:"Cómo se construyen los exámenes"}, name:"National vs. State Sections — Guide",
+  en:"A clear explainer of the two-part exam structure: what the national section covers and why the state section doesn't transfer.",
+  es:"Una explicación clara de la estructura en dos partes: qué cubre la sección nacional y por qué la sección estatal no se transfiere.",
+  url:"https://academy.theelitecompany.com/guides/national-vs-state-insurance-exam-sections"}
+];
+
+var QUIZ = [
+ {en:{q:"A homeowner policy pays a claim and restores the owner to the same financial position as before the loss — no better, no worse. Which principle is this?",
+   opts:["Indemnity","Utmost good faith","Adhesion","Aleatory"], a:0,
+   why:"Indemnity means being made whole. Insurance restores; it isn't meant to profit the insured."},
+  es:{q:"Una póliza de propietario paga una reclamación y devuelve al dueño a la misma posición financiera que antes de la pérdida, ni mejor ni peor. ¿Qué principio es este?",
+   opts:["Indemnización","Máxima buena fe","Adhesión","Aleatorio"], a:0,
+   why:"La indemnización significa quedar como antes. El seguro restaura; no busca que el asegurado gane."}},
+ {en:{q:"Which part of an insurance exam changes from state to state?",
+   opts:["Policy provisions","The state-law section: licensing, the commissioner's authority, unfair trade practices","Underwriting basics","Insurance terminology"], a:1,
+   why:"The national section covers the same subject matter everywhere. The state section tests your own state's insurance code."},
+  es:{q:"¿Qué parte de un examen de seguros cambia de un estado a otro?",
+   opts:["Las disposiciones de la póliza","La sección de ley estatal: licencias, autoridad del comisionado, prácticas desleales","Fundamentos de suscripción","Terminología de seguros"], a:1,
+   why:"La sección nacional cubre la misma materia en todas partes. La sección estatal examina el código de seguros de tu propio estado."}},
+ {en:{q:"A peril is best defined as:",
+   opts:["Something that increases the chance of loss","The cause of a loss, such as fire or wind","A condition that must exist for coverage","The chance of loss itself"], a:1,
+   why:"A peril is the cause of loss. A hazard increases the chance or severity; risk is the chance of loss."},
+  es:{q:"Un «peril» (peligro asegurado) se define mejor como:",
+   opts:["Algo que aumenta la probabilidad de pérdida","La causa de una pérdida, como fuego o viento","Una condición necesaria para la cobertura","La probabilidad de pérdida en sí"], a:1,
+   why:"El peril es la causa de la pérdida. El hazard aumenta la probabilidad o gravedad; el riesgo es la probabilidad de pérdida."}},
+ {en:{q:"In Tennessee, the Property and Casualty licenses are tested as:",
+   opts:["One combined exam","Two separate exams","A single exam with an optional state supplement","An open-book exam"], a:1,
+   why:"Tennessee tests Property and Casualty separately — 68 scored questions each, with Tennessee law making up 18 of the 68."},
+  es:{q:"En Tennessee, las licencias de Propiedad y Responsabilidad Civil se examinan como:",
+   opts:["Un examen combinado","Dos exámenes separados","Un solo examen con suplemento estatal opcional","Un examen a libro abierto"], a:1,
+   why:"Tennessee examina Propiedad y Responsabilidad Civil por separado: 68 preguntas puntuadas cada uno, con 18 de 68 de ley de Tennessee."}},
+ {en:{q:"For Tennessee commercial policies, the 60-day figure students often cite belongs to:",
+   opts:["Cancellation for nonpayment","Nonrenewal","The free-look period","The grace period"], a:1,
+   why:"Cancellation takes effect at least 10 days after mailing for commercial policies. The 60 days is the nonrenewal figure — a classic mix-up."},
+  es:{q:"En las pólizas comerciales de Tennessee, la cifra de 60 días que muchos estudiantes citan corresponde a:",
+   opts:["Cancelación por falta de pago","No renovación","El período de revisión gratuita","El período de gracia"], a:1,
+   why:"La cancelación entra en vigor al menos 10 días después del envío en pólizas comerciales. Los 60 días corresponden a la no renovación: una confusión clásica."}},
+ {en:{q:"The declarations page of a policy typically shows:",
+   opts:["The exclusions only","Who is insured, what is covered, limits and the policy period","The insurer's financial ratings","State statutes"], a:1,
+   why:"Declarations personalize the policy: named insured, covered property or risks, limits, premium and dates."},
+  es:{q:"La página de declaraciones de una póliza normalmente muestra:",
+   opts:["Solo las exclusiones","Quién está asegurado, qué está cubierto, límites y vigencia","Las calificaciones financieras de la aseguradora","Los estatutos estatales"], a:1,
+   why:"Las declaraciones personalizan la póliza: asegurado nombrado, bienes o riesgos cubiertos, límites, prima y fechas."}}
+];
+
+var PLAN = {
+ en:[["Days 1–2","National concepts","Work the eight national modules above. Terms first, then policy structure."],
+     ["Days 3–4","Free supplements","Add the free supplements below — Prometric's and Tests.com's practice tests — for extra reps alongside the Quicademy modules. Take them untimed and note every missed concept, not just the question."],
+     ["Day 5","State law","Switch to your state's outline. Licensing, commissioner, unfair trade practices, state-only rules."],
+     ["Day 6","Timed practice","Full practice test under real time. Tennessee Property pace: 68 questions in 1 hr 45 min."],
+     ["Day 7","Weak spots only","Re-study only what you missed. Confirm state numbers in the official candidate handbook."]],
+ es:[["Días 1–2","Conceptos nacionales","Trabaja los ocho módulos nacionales. Primero los términos, luego la estructura de la póliza."],
+     ["Días 3–4","Suplementos gratuitos","Agrega los suplementos gratuitos de abajo — los exámenes de Prometric y Tests.com — como práctica extra junto a los módulos de Quicademy. Hazlos sin tiempo y anota cada concepto fallado, no solo la pregunta."],
+     ["Día 5","Ley estatal","Pasa al temario de tu estado. Licencias, comisionado, prácticas desleales y reglas propias del estado."],
+     ["Día 6","Práctica con tiempo","Examen completo con tiempo real. Ritmo de Propiedad en Tennessee: 68 preguntas en 1 h 45 min."],
+     ["Día 7","Solo puntos débiles","Repasa solo lo que fallaste. Confirma los números estatales en el manual oficial del candidato."]]
+};
+
+var I18N = {
+ en:{brandSub:"Insurance Exam Hub",linePC:"Property & Casualty",lineLH:"Life & Health",
+  heroTitle:"Pass your insurance exam, <em>state by state.</em>",
+  heroLede:"Pick your state on the map. Quicademy's own modules, state pages, books and quiz are the main study path: learn the national concepts that are the same everywhere, then add your state's own laws — the part that actually changes from state to state. Free third-party practice is linked further down as supplements, in English or Spanish.",
+  stat1:"states, DC & territories",stat2:"exam lines: P&C and Life & Health",stat3:"languages: English & Spanish",stat4b:"Free",stat4:"supplements linked below",
+  mapTitle:"1 · Choose your state",mapSub:"The real map — every state in its true shape and place. Hover or tap a state to see its name; click it to load its exam page below. Alaska, Hawaii and Puerto Rico appear as insets, the small Northeast states are labelled at the right, and the other territories sit just below the map.",terrHead:"U.S. territories — real island outlines, tap to open",
+  searchLabel:"Search for a state",searchPh:"Search a state — e.g. Tennessee",searchGo:"Go",
+  legendVerified:"State page fully verified (Tennessee)",legendTerr:"Real state boundaries · AK, HI & PR as insets · small Northeast states labelled at right",
+  detailFactsH:"Exam facts",detailCheckH:"What to study for the state section",btnNational:"Study Quicademy's national material",btnFree:"Free supplements",
+  vsTitle:"2 · What transfers — and what doesn't",vsSub:"Every licensing exam has two parts. Knowing which part you're studying saves you from learning the wrong state's rules.",
+  vsNatH:"National section — same everywhere",vsNatP:"Product knowledge, policy provisions, underwriting and insurance terms are the same subject matter in every state. That's why general practice tests work no matter where you'll test — most of your studying transfers.",
+  vsStateH:"State section — your state only",vsStateP:"This tests your state's insurance code: licensing rules, the commissioner's authority, unfair trade practices and state-specific policy requirements. Time limits, notice periods and policy forms differ by state — and generic material can be thin here, so always pair it with your state's official exam content outline.",
+  tnTitle:"Tennessee, worked in full",tnIntro:"Tennessee is this hub's fully verified page — every number below comes from Quicademy's Tennessee P&C study book, built from the Tennessee candidate handbook. Use it as the model for what a complete state page looks like.",
+  tnF1k:"Exams",tnF1:"Property and Casualty are two separate exams in Tennessee — not one combined test.",
+  tnF2k:"Property exam",tnF2:"68 scored questions · 1 hour 45 minutes",
+  tnF3k:"State law weight",tnF3:"Tennessee law makes up 18 of the 68 scored questions on each exam.",
+  tnF4k:"Cost",tnF4:"$80 for the pair of exams, through Pearson VUE.",
+  tnCheckH:"Tennessee state-section topics",tnNote:"One rule students mix up: for commercial policies, cancellation takes effect at least 10 days after mailing — the 60-day figure belongs to nonrenewal, not cancellation.",
+  resTitle:"3 · Free supplements — extra practice alongside Quicademy",resSub:"Supplements, not the main route: Quicademy's modules, state pages and books above are the primary study path. Use these free third-party tests and guides for extra practice on top — they are handy for national concepts, but their state-law questions are generic, so keep your state section with Quicademy and your state's official outline.",
+  paidH:"Paid supplements worth knowing about",paidP:"Also supplements, not substitutes for Quicademy's materials: Pearson VUE's own practice tests ($19.95) are the closest match to the real exam's format, because Pearson VUE writes the real thing. Kaplan offers free samples, on-demand webinars, state-specific QuickSheets and a short Life & Health readiness quiz with explanations — useful extra reps once the Quicademy modules are down.",
+  quizTitle:"4 · Try it: the Quicademy practice quiz",quizSub:"Quicademy's own questions on the national concepts tested the same way in every state. Pick an answer and check it — explanations appear right away.",
+  checkAll:"Check all answers",planTitle:"A simple 7-day study plan",dirTitle:"All states & territories A–Z",
+  dirSub:"Every jurisdiction, listed for anyone who'd rather tap a name than the map — and so search engines can find each state's page.",
+  foot1:"Quicademy Insurance Exam Hub — study material for the national sections applies in every state; state-law details change, so confirm anything that decides your exam against your state's official candidate handbook and department of insurance before you test.",
+  foot2:"User-made flashcard sets and uploaded study guides (Quizlet, Scribd, Docsity) aren't vetted — treat them as practice, not authority.",
+  visit:"Visit site →", question:"Question",
+  badgeVerified:"Fully verified state page", badgeStandard:"State page — state law in research",
+  researchNote:"Honest status: this state's own exam numbers and statutes have not been verified yet, so they are not printed here — invented state law helps no one pass. What you do get today is complete: the full national material below (it applies in this state), the standard state-section checklist at right, and the free supplements. Verify this state's numbers in its official exam content outline before you test.",
+  detailIntroPC:"study page for the {line} exams. Start with the national material below — it applies here in full — then work the state section checklist.",
+  detailIntroTN:"Tennessee's page is complete and verified, including the numbers students most often get wrong. Property and Casualty are tested as two separate exams here.",
+  factLine:"Exam line", factStatus:"State-law detail", factStatusTN:"Verified in Quicademy's Tennessee P&C study book (built from the candidate handbook)", factStatusGen:"Follow the checklist, then confirm numbers in the official state outline",
+  factVendor:"Where to confirm", factVendorGen:"Your state department of insurance & the official exam content outline (Pearson VUE candidate handbook where applicable)",
+  factVendorTN:"Pearson VUE candidate handbook — Tennessee", score:"{c} of {t} correct", scoreNone:"Answer the questions, then check your score."},
+ es:{brandSub:"Centro de Exámenes de Seguros",linePC:"Propiedad y Resp. Civil",lineLH:"Vida y Salud",
+  heroTitle:"Aprueba tu examen de seguros, <em>estado por estado.</em>",
+  heroLede:"Elige tu estado en el mapa. Los módulos, las páginas estatales, los libros y la prueba de Quicademy son la ruta principal de estudio: aprende los conceptos nacionales, iguales en todas partes, y luego agrega las leyes de tu propio estado, la parte que sí cambia de estado en estado. La práctica gratuita de terceros está enlazada más abajo como suplementos, en inglés o español.",
+  stat1:"estados, DC y territorios",stat2:"líneas: Propiedad/Resp. Civil y Vida/Salud",stat3:"idiomas: inglés y español",stat4b:"Gratis",stat4:"suplementos enlazados abajo",
+  mapTitle:"1 · Elige tu estado",mapSub:"El mapa real: cada estado con su forma y lugar verdaderos. Pasa el cursor o toca un estado para ver su nombre; haz clic para cargar su página de examen abajo. Alaska, Hawái y Puerto Rico aparecen como recuadros, los estados pequeños del noreste están etiquetados a la derecha y los demás territorios están justo debajo del mapa.",terrHead:"Territorios de EE. UU. — contornos reales de las islas, toca para abrir",
+  searchLabel:"Buscar un estado",searchPh:"Busca un estado — ej. Tennessee",searchGo:"Ir",
+  legendVerified:"Página estatal totalmente verificada (Tennessee)",legendTerr:"Límites estatales reales · AK, HI y PR como recuadros · estados pequeños del noreste etiquetados a la derecha",
+  detailFactsH:"Datos del examen",detailCheckH:"Qué estudiar para la sección estatal",btnNational:"Estudiar el material nacional de Quicademy",btnFree:"Suplementos gratuitos",
+  vsTitle:"2 · Lo que se transfiere — y lo que no",vsSub:"Todo examen de licencia tiene dos partes. Saber cuál estás estudiando te ahorra aprender las reglas del estado equivocado.",
+  vsNatH:"Sección nacional — igual en todas partes",vsNatP:"El conocimiento de productos, las disposiciones de póliza, la suscripción y los términos de seguros son la misma materia en todos los estados. Por eso los exámenes generales de práctica sirven donde sea que te examines: la mayor parte de tu estudio se transfiere.",
+  vsStateH:"Sección estatal — solo tu estado",vsStateP:"Examina el código de seguros de tu estado: reglas de licencias, autoridad del comisionado, prácticas comerciales desleales y requisitos de póliza propios del estado. Los tiempos, plazos de aviso y formularios difieren por estado, y el material genérico puede quedarse corto aquí: acompáñalo siempre del temario oficial de tu estado.",
+  tnTitle:"Tennessee, trabajado en detalle",tnIntro:"Tennessee es la página totalmente verificada de este centro: cada número proviene del material del manual del candidato de Tennessee detrás del libro de estudio de Quicademy. Úsala como modelo de una página estatal completa.",
+  tnF1k:"Exámenes",tnF1:"Propiedad y Responsabilidad Civil son dos exámenes separados en Tennessee, no una sola prueba combinada.",
+  tnF2k:"Examen de Propiedad",tnF2:"68 preguntas puntuadas · 1 hora 45 minutos",
+  tnF3k:"Peso de la ley estatal",tnF3:"La ley de Tennessee representa 18 de las 68 preguntas puntuadas de cada examen.",
+  tnF4k:"Costo",tnF4:"$80 por el par de exámenes, a través de Pearson VUE.",
+  tnCheckH:"Temas de la sección estatal de Tennessee",tnNote:"Una regla que se confunde mucho: en pólizas comerciales, la cancelación entra en vigor al menos 10 días después del envío; la cifra de 60 días corresponde a la no renovación, no a la cancelación.",
+  resTitle:"3 · Suplementos gratuitos — práctica extra junto a Quicademy",resSub:"Suplementos, no la ruta principal: los módulos, las páginas estatales y los libros de Quicademy de arriba son la ruta principal de estudio. Usa estas pruebas y guías gratuitas de terceros como práctica extra: sirven para los conceptos nacionales, pero sus preguntas de ley estatal son genéricas, así que mantén tu sección estatal con Quicademy y el temario oficial de tu estado.",
+  paidH:"Suplementos de pago que vale la pena conocer",paidP:"También suplementos, no sustitutos del material de Quicademy: los exámenes de práctica de Pearson VUE ($19.95) son lo más parecido al formato real, porque Pearson VUE crea el examen verdadero. Kaplan ofrece muestras gratis, seminarios web, QuickSheets por estado y una breve prueba de preparación de Vida y Salud con explicaciones: práctica extra útil una vez dominados los módulos de Quicademy.",
+  quizTitle:"4 · Pruébalo: la prueba de práctica de Quicademy",quizSub:"Preguntas propias de Quicademy sobre los conceptos nacionales que se examinan igual en todos los estados. Elige una respuesta y compruébala: la explicación aparece enseguida.",
+  checkAll:"Comprobar todas las respuestas",planTitle:"Un plan de estudio sencillo de 7 días",dirTitle:"Todos los estados y territorios A–Z",
+  dirSub:"Cada jurisdicción, en lista para quien prefiere tocar un nombre en vez del mapa, y para que los buscadores encuentren la página de cada estado.",
+  foot1:"Centro de Exámenes de Seguros de Quicademy: el material de las secciones nacionales aplica en todos los estados; los detalles de ley estatal cambian, así que confirma lo que decida tu examen en el manual oficial del candidato y el departamento de seguros de tu estado antes de examinarte.",
+  foot2:"Los juegos de tarjetas y guías subidos por usuarios (Quizlet, Scribd, Docsity) no están verificados: úsalos como práctica, no como autoridad.",
+  visit:"Visitar el sitio →", question:"Pregunta",
+  badgeVerified:"Página estatal totalmente verificada", badgeStandard:"Página estatal — ley estatal en investigación",
+  researchNote:"Estado honesto: los números de examen y estatutos propios de este estado aún no se han verificado, así que no se imprimen aquí: inventar ley estatal no ayuda a nadie a aprobar. Lo que sí tienes hoy es completo: todo el material nacional de abajo (aplica en este estado), la lista estándar de la sección estatal a la derecha y los suplementos gratuitos. Verifica los números de este estado en su temario oficial antes de examinarte.",
+  detailIntroPC:"página de estudio para los exámenes de {line}. Empieza con el material nacional de abajo — aplica aquí por completo — y luego trabaja la lista de la sección estatal.",
+  detailIntroTN:"La página de Tennessee está completa y verificada, incluidos los números que más se confunden. Propiedad y Responsabilidad Civil se examinan aquí como dos exámenes separados.",
+  factLine:"Línea de examen", factStatus:"Detalle de ley estatal", factStatusTN:"Verificado en el libro de estudio de P&C de Tennessee de Quicademy (basado en el manual del candidato)", factStatusGen:"Sigue la lista y luego confirma los números en el temario oficial del estado",
+  factVendor:"Dónde confirmarlo", factVendorGen:"El departamento de seguros de tu estado y el temario oficial del examen (manual del candidato de Pearson VUE cuando aplique)",
+  factVendorTN:"Manual del candidato de Pearson VUE — Tennessee", score:"{c} de {t} correctas", scoreNone:"Responde las preguntas y luego comprueba tu puntuación."}
+};
+
+/* ============ STATE ============ */
+var lang = "es", line = "pc", selected = "TN";
+function t(k){ return I18N[lang][k] || I18N.en[k] || k; }
+function lineName(){ return line === "pc" ? t("linePC") : t("lineLH"); }
+function stateName(s){ return s[1]; }
+
+/* ============ MAP (real state boundaries) ============ */
+var STATE_PATHS = {"AL":"M464.3,223.5 L486.0,223.7 L488.2,236.6 L491.2,255.6 L492.7,259.8 L494.0,262.2 L493.5,263.7 L494.9,264.6 L492.8,266.4 L492.9,268.3 L491.8,270.9 L493.0,275.4 L492.1,279.3 L493.5,283.5 L487.4,283.5 L461.3,283.5 L460.9,285.5 L463.7,288.4 L463.2,290.8 L464.1,292.1 L462.3,294.3 L460.6,294.8 L457.5,292.3 L457.1,288.6 L456.2,288.2 L455.0,291.0 L454.6,293.7 L451.4,293.0 L450.5,270.1 L453.3,241.6 L455.1,225.1 L453.8,223.6 L464.3,223.5 Z","AK":"M216.1,485.9 L216.3,485.0 L217.2,485.5 L217.0,486.4 L215.9,486.3 L216.1,485.9 Z M215.1,484.2 L215.9,484.9 L215.5,485.8 L215.1,485.5 L215.1,484.2 Z M210.2,478.7 L211.2,478.6 L211.7,478.8 L211.5,479.6 L210.6,479.8 L209.8,479.3 L210.2,478.7 Z M207.5,479.2 L209.4,479.4 L209.9,480.4 L211.7,481.6 L212.4,482.3 L212.4,482.9 L212.9,483.0 L212.9,483.8 L213.7,484.5 L213.8,485.2 L214.3,485.0 L214.5,485.5 L214.6,487.6 L214.3,488.1 L213.1,488.0 L212.7,487.0 L212.3,487.0 L211.4,486.2 L211.2,486.5 L210.5,486.2 L210.6,487.0 L211.3,486.8 L211.7,487.1 L211.5,488.2 L210.7,488.1 L209.4,486.7 L209.1,486.0 L209.1,485.3 L208.2,485.3 L208.2,484.8 L208.9,484.7 L209.7,484.2 L209.3,483.3 L208.4,483.1 L208.3,481.7 L208.0,481.0 L207.4,481.5 L207.1,480.7 L207.8,480.3 L207.2,479.4 L207.5,479.2 Z M206.9,483.5 L207.8,483.9 L208.3,483.4 L208.9,483.6 L208.3,484.4 L207.4,484.2 L206.9,483.5 Z M206.2,476.1 L205.6,475.5 L206.3,475.2 L208.6,475.7 L209.7,475.7 L210.4,476.7 L211.7,477.5 L211.6,478.1 L210.9,478.4 L209.9,478.3 L209.2,478.7 L208.3,478.4 L207.3,478.7 L207.0,477.4 L207.1,476.6 L206.4,476.5 L206.2,476.1 Z M205.3,478.5 L204.7,478.1 L204.1,477.2 L204.0,476.5 L204.5,476.2 L205.1,476.5 L205.2,476.0 L206.9,476.9 L207.0,477.9 L206.5,478.0 L206.1,479.1 L206.5,479.4 L206.0,480.6 L205.3,480.3 L205.2,481.1 L204.8,480.7 L204.5,479.2 L205.3,478.5 Z M203.1,479.6 L202.9,480.2 L202.3,479.8 L200.7,477.4 L199.7,476.7 L200.1,476.2 L199.7,474.8 L198.5,473.7 L199.7,472.6 L200.2,473.1 L201.2,473.4 L202.1,473.5 L202.2,474.4 L203.1,477.2 L203.1,479.6 Z M202.7,469.1 L204.2,469.5 L205.0,469.4 L205.0,469.9 L206.2,471.3 L205.4,471.1 L205.2,471.6 L206.1,472.4 L206.4,473.7 L205.4,474.1 L205.1,474.6 L203.7,475.5 L203.2,475.5 L203.0,474.5 L203.3,473.9 L203.2,472.9 L202.7,471.8 L202.8,471.2 L202.4,469.8 L201.9,469.2 L201.7,468.1 L202.7,469.1 Z M197.8,473.9 L198.4,473.9 L199.1,474.9 L198.8,475.6 L197.8,475.7 L198.0,474.7 L197.8,473.9 Z M196.0,469.2 L197.3,469.2 L198.1,468.7 L199.4,469.4 L198.7,470.1 L198.9,470.4 L199.6,469.6 L201.0,469.8 L201.9,470.4 L201.4,471.5 L201.8,471.6 L202.3,473.0 L201.1,473.2 L199.0,472.1 L199.1,473.2 L198.4,473.7 L197.7,473.5 L197.2,472.8 L196.3,472.3 L195.6,471.2 L194.8,470.7 L194.8,469.9 L195.4,469.6 L195.6,468.9 L196.0,469.2 Z M149.6,458.4 L147.7,459.8 L147.6,460.3 L146.1,460.7 L146.4,459.8 L148.0,459.0 L149.0,458.0 L149.6,458.4 Z M147.5,456.4 L147.2,457.5 L146.6,458.7 L145.8,458.3 L146.5,456.9 L147.5,456.4 Z M146.5,404.2 L150.4,404.5 L154.8,404.6 L160.1,405.7 L163.2,404.8 L166.0,404.9 L171.1,406.3 L173.8,407.1 L175.7,407.4 L178.0,457.8 L183.9,457.6 L185.6,460.0 L191.0,465.4 L194.7,464.0 L195.9,462.4 L199.4,460.6 L201.7,463.4 L204.1,465.0 L209.4,469.5 L212.0,473.0 L214.2,475.4 L215.1,477.8 L219.6,479.1 L221.2,480.3 L222.4,482.3 L222.6,485.4 L219.6,487.5 L218.8,486.0 L219.0,484.7 L216.9,485.2 L214.6,483.2 L213.4,482.7 L213.0,481.9 L211.3,479.9 L212.7,478.5 L211.1,476.6 L207.9,472.6 L206.6,471.2 L203.3,469.2 L199.9,464.7 L200.7,467.2 L200.3,469.0 L197.6,468.2 L196.1,466.2 L194.7,465.8 L196.4,467.4 L194.7,468.4 L193.1,468.2 L189.0,466.2 L185.9,464.2 L181.1,462.2 L182.1,461.2 L181.9,459.3 L176.0,460.9 L172.7,459.8 L167.6,459.0 L161.8,458.7 L159.2,457.1 L155.3,456.9 L151.6,458.2 L152.2,457.0 L153.1,456.1 L150.8,453.9 L148.7,454.2 L146.6,455.1 L145.3,454.1 L145.1,455.5 L145.5,458.0 L145.2,458.3 L143.9,459.5 L141.0,459.6 L140.1,460.0 L139.1,460.5 L136.9,461.6 L134.5,462.5 L131.4,463.8 L128.5,463.5 L130.7,462.4 L132.2,460.7 L129.0,460.7 L131.1,457.6 L131.0,455.6 L135.9,454.4 L136.7,453.3 L134.2,452.5 L132.0,453.9 L129.1,455.5 L127.1,456.8 L126.0,459.1 L123.9,461.2 L121.6,461.9 L119.3,462.9 L122.4,465.1 L121.2,467.0 L119.5,467.7 L117.8,470.0 L115.5,470.2 L114.1,471.2 L112.3,472.7 L110.3,473.1 L108.8,475.8 L106.0,477.0 L103.7,477.4 L102.1,478.6 L101.7,479.5 L95.6,483.3 L94.8,481.9 L92.3,483.2 L91.1,484.0 L87.5,484.5 L86.7,483.7 L84.6,485.7 L83.2,485.2 L82.9,485.8 L81.1,486.1 L81.0,486.8 L80.5,488.1 L76.4,488.6 L74.1,489.8 L73.7,488.3 L77.3,486.3 L79.8,486.5 L81.6,485.5 L86.2,481.7 L90.3,481.1 L90.5,482.5 L92.1,482.2 L91.7,481.4 L93.4,478.9 L98.5,476.5 L99.6,476.1 L102.6,473.5 L104.9,467.6 L102.4,466.9 L100.2,466.0 L98.9,466.6 L98.0,468.0 L95.2,465.3 L93.8,465.5 L90.3,465.5 L86.5,467.3 L86.1,464.6 L85.8,460.9 L83.5,458.5 L80.4,460.3 L76.1,460.2 L73.8,457.9 L72.2,455.8 L71.7,454.2 L71.0,453.7 L69.0,452.5 L67.7,451.4 L67.8,449.7 L69.6,447.9 L73.3,445.3 L75.0,442.2 L79.8,443.1 L84.2,440.7 L87.3,440.9 L90.7,438.8 L88.6,435.8 L90.6,434.6 L87.9,433.8 L84.7,434.2 L82.7,435.8 L80.9,435.0 L78.5,434.8 L72.5,435.6 L66.5,434.5 L65.2,432.6 L66.0,430.7 L61.9,430.3 L59.1,428.8 L66.8,426.1 L69.5,426.0 L71.7,424.6 L77.9,424.1 L77.2,426.1 L80.5,426.8 L83.8,426.9 L87.3,425.8 L89.1,425.3 L85.9,424.3 L82.8,422.2 L85.1,423.6 L87.6,424.1 L86.0,421.4 L82.4,421.4 L77.8,420.3 L74.5,417.8 L69.1,415.9 L65.2,414.3 L67.3,411.5 L76.9,411.0 L81.0,407.6 L84.1,404.9 L88.0,404.2 L95.5,401.2 L98.4,401.2 L105.1,400.2 L109.0,398.5 L111.9,400.3 L113.3,400.9 L114.7,400.2 L117.0,400.8 L120.1,400.7 L125.9,400.7 L129.2,402.5 L131.9,403.2 L135.5,403.1 L139.3,402.7 L143.0,403.2 L145.8,403.8 L146.5,404.2 Z M124.4,470.2 L124.3,470.4 L122.8,470.0 L123.9,468.6 L124.9,468.5 L125.5,467.3 L126.3,468.4 L126.9,468.0 L128.1,468.6 L128.1,469.5 L126.3,469.6 L125.6,470.0 L124.4,470.2 Z M120.0,472.8 L121.2,472.1 L120.1,471.9 L120.1,471.3 L121.0,470.9 L121.6,471.2 L121.7,471.8 L122.1,471.4 L122.1,470.5 L122.9,470.9 L123.1,470.3 L123.8,470.7 L124.6,470.7 L125.3,470.3 L126.4,470.9 L126.4,472.5 L127.7,472.3 L126.9,473.4 L125.2,473.0 L125.8,473.6 L125.3,474.2 L124.5,473.9 L124.5,475.0 L123.2,475.3 L122.8,475.7 L122.0,475.3 L121.1,476.5 L120.4,476.6 L119.7,477.1 L119.5,475.9 L118.5,476.5 L118.4,476.1 L117.6,475.7 L117.5,474.7 L116.6,474.2 L117.1,472.9 L118.8,472.1 L119.9,472.2 L120.0,472.8 Z M117.5,477.8 L116.6,478.9 L116.3,478.8 L117.5,477.8 Z M112.8,481.5 L113.5,481.6 L113.2,482.7 L112.1,482.6 L111.9,482.2 L112.8,481.5 Z M94.5,485.0 L94.2,486.1 L92.9,487.1 L93.5,485.6 L94.0,485.8 L94.5,485.0 Z M91.8,484.6 L92.6,484.6 L92.5,485.2 L91.7,485.8 L91.0,485.4 L90.6,485.8 L90.3,484.8 L90.6,484.4 L91.8,484.6 Z M84.3,486.6 L84.4,487.1 L83.9,487.4 L83.5,486.9 L84.3,486.6 Z M83.6,439.9 L83.0,440.4 L82.8,439.9 L83.6,439.9 Z M81.9,489.3 L82.9,489.5 L82.8,489.9 L82.0,489.9 L81.9,489.3 Z M70.1,490.3 L70.4,490.9 L69.8,491.2 L69.6,490.5 L70.1,490.3 Z M69.3,491.1 L68.0,491.7 L67.7,491.2 L68.3,490.7 L69.3,491.1 Z M66.6,457.6 L67.6,457.4 L67.8,457.7 L68.7,457.6 L69.6,458.0 L69.7,459.5 L69.3,460.0 L68.2,460.3 L67.9,460.9 L66.3,460.3 L65.6,460.3 L63.9,459.5 L63.4,459.5 L62.4,459.1 L62.1,458.4 L62.6,458.2 L64.2,458.4 L64.9,457.8 L65.7,457.8 L66.1,457.4 L66.6,457.6 Z M66.6,491.8 L67.3,492.3 L65.9,493.3 L65.9,493.4 L67.7,492.7 L67.7,493.1 L67.0,493.6 L65.8,493.9 L65.7,494.4 L64.4,495.0 L63.3,495.0 L62.6,495.5 L61.2,495.9 L60.5,495.5 L61.9,494.9 L62.4,495.0 L63.5,494.5 L63.2,494.0 L63.8,493.4 L64.7,493.7 L64.8,493.3 L63.8,493.2 L63.3,492.8 L63.8,492.2 L65.4,491.8 L65.8,492.5 L66.6,491.8 Z M56.2,496.5 L57.8,495.4 L57.9,495.0 L58.6,494.5 L59.6,494.2 L60.1,494.5 L60.3,495.2 L58.4,496.0 L57.4,497.1 L56.6,497.5 L56.2,496.5 Z M52.1,497.9 L52.3,498.4 L51.2,498.4 L51.0,498.1 L52.1,497.9 Z M50.4,474.5 L49.8,475.0 L49.7,474.5 L50.4,474.5 Z M48.1,498.9 L48.4,499.4 L47.6,499.8 L47.5,499.3 L48.1,498.9 Z M43.5,439.4 L46.9,440.2 L48.9,439.5 L49.8,439.6 L50.6,440.0 L50.8,440.6 L52.5,441.0 L53.1,441.3 L55.3,441.5 L56.6,441.7 L55.9,442.5 L54.8,442.3 L53.7,442.5 L53.1,442.8 L52.6,443.6 L51.7,442.9 L50.8,442.4 L49.9,442.3 L49.4,441.8 L47.3,441.1 L46.3,441.0 L44.7,441.6 L43.5,441.3 L43.0,440.7 L43.5,439.4 Z M40.5,500.6 L40.6,501.2 L39.8,501.3 L40.0,500.8 L40.5,500.6 Z M35.4,501.9 L36.0,502.1 L37.6,502.1 L37.6,502.3 L35.7,502.5 L35.4,501.9 Z M32.4,501.2 L32.4,500.7 L33.0,500.4 L33.9,501.0 L33.5,501.5 L33.0,501.4 L33.2,502.0 L32.4,502.1 L30.6,502.7 L29.6,502.5 L29.9,502.1 L31.0,502.1 L32.4,501.2 Z M23.2,503.5 L24.0,503.4 L24.0,504.1 L23.0,504.0 L21.7,504.8 L21.3,503.7 L21.8,503.7 L21.9,502.9 L22.5,502.9 L22.5,503.5 L23.2,503.5 Z M20.2,503.0 L20.7,503.3 L20.4,504.2 L19.7,504.4 L19.7,503.9 L20.2,503.0 Z M16.1,503.1 L16.8,503.2 L17.5,503.8 L16.8,504.6 L16.1,503.1 Z M-22.6,497.3 L-23.4,497.7 L-23.4,498.3 L-30.3,498.6 L-29.2,497.7 L-29.2,497.3 L-22.6,497.3 Z","AZ":"M195.4,193.5 L195.3,278.5 L170.2,278.5 L155.7,272.9 L123.8,261.1 L125.0,257.7 L127.4,257.2 L128.1,255.9 L127.4,253.1 L125.7,253.0 L124.9,247.4 L127.4,245.3 L127.8,243.0 L127.3,239.5 L128.8,236.9 L130.7,235.9 L132.2,233.9 L129.8,231.8 L128.1,227.8 L126.1,225.4 L126.1,223.5 L126.8,221.4 L126.5,218.6 L125.5,215.8 L124.8,207.0 L129.3,206.4 L130.8,208.2 L132.0,208.1 L133.3,205.6 L133.3,193.5 L177.3,193.4 L195.4,193.5 Z","AR":"M376.0,201.0 L429.6,201.1 L430.7,203.9 L428.8,205.7 L426.8,208.5 L434.9,208.5 L434.5,211.3 L432.6,212.1 L432.2,214.4 L429.9,216.9 L430.1,220.5 L428.9,223.2 L427.7,223.6 L428.4,224.9 L426.4,226.0 L425.6,228.6 L424.3,229.2 L424.5,232.2 L422.2,233.0 L422.3,234.0 L419.7,236.5 L420.5,238.1 L418.2,240.5 L416.2,245.1 L418.4,247.1 L417.3,248.3 L418.0,251.4 L417.1,253.5 L386.8,253.2 L381.4,253.2 L381.4,245.3 L379.6,244.6 L377.2,245.3 L375.9,243.9 L376.6,217.6 L374.3,201.0 L376.0,201.0 Z","CA":"M19.4,118.4 L30.0,118.3 L46.7,118.6 L59.5,118.6 L59.6,144.5 L59.5,163.5 L75.5,177.0 L90.5,190.2 L102.4,201.0 L111.0,208.9 L126.1,223.5 L126.1,225.4 L128.1,227.8 L129.8,231.8 L132.2,233.9 L130.7,235.9 L128.8,236.9 L127.3,239.5 L127.8,243.0 L127.4,245.3 L124.9,247.4 L125.7,253.0 L127.4,253.1 L128.1,255.9 L127.4,257.2 L125.0,257.7 L108.5,259.1 L95.2,260.5 L93.7,258.5 L93.6,255.4 L92.6,251.7 L90.9,249.0 L87.0,245.4 L82.0,242.0 L81.1,243.0 L79.2,242.4 L79.5,240.9 L77.3,237.9 L74.4,238.5 L69.2,236.3 L68.5,234.5 L65.0,232.3 L61.1,232.4 L57.8,231.4 L53.7,231.8 L51.5,229.8 L52.0,225.6 L51.2,225.0 L51.7,222.0 L48.4,219.8 L48.3,216.7 L47.1,216.6 L45.0,214.0 L43.6,213.4 L43.0,211.7 L38.2,205.6 L36.0,203.8 L35.5,198.9 L36.5,199.3 L37.4,196.5 L35.6,193.8 L33.4,194.2 L30.6,191.8 L29.5,189.9 L29.8,188.1 L28.3,185.7 L28.3,181.7 L30.6,181.7 L29.7,176.2 L28.7,176.8 L28.5,179.5 L26.0,180.1 L23.1,178.1 L22.6,174.5 L20.7,171.7 L18.2,170.0 L16.8,168.0 L13.2,164.2 L13.8,163.0 L12.1,158.0 L12.8,155.2 L11.8,151.0 L8.6,146.9 L5.4,144.6 L4.8,141.9 L8.0,135.3 L8.6,133.1 L8.0,131.4 L9.1,126.9 L8.1,122.8 L6.7,121.8 L7.3,118.5 L19.4,118.4 Z","CO":"M209.3,133.4 L236.5,133.5 L257.3,133.4 L282.1,133.4 L282.1,148.5 L282.2,193.6 L270.3,193.5 L253.7,193.6 L222.4,193.6 L215.5,193.5 L195.4,193.5 L195.4,176.0 L195.2,174.4 L195.3,161.6 L195.3,133.5 L209.3,133.4 Z","CT":"M641.7,117.9 L657.2,118.2 L657.2,118.4 L657.2,127.3 L656.5,128.7 L655.4,128.4 L649.9,129.6 L643.5,129.3 L640.7,131.3 L637.7,132.0 L634.2,133.7 L633.3,132.0 L636.4,130.3 L635.5,129.1 L636.3,117.7 L641.7,117.9 Z","DE":"M612.4,151.4 L611.2,153.2 L609.9,154.2 L610.2,156.6 L612.0,158.8 L612.5,162.5 L615.2,166.4 L616.4,166.5 L616.9,171.7 L608.9,171.6 L607.8,152.7 L609.9,151.0 L612.4,151.4 Z","DC":"M592.3,163.6 L593.8,165.1 L592.2,166.6 L591.3,164.5 L592.3,163.6 Z","FL":"M487.4,283.5 L493.5,283.5 L495.2,287.8 L512.1,288.8 L528.0,289.9 L528.6,293.1 L530.1,293.1 L530.7,290.0 L530.2,287.2 L531.4,286.1 L534.2,287.3 L537.6,287.9 L538.4,294.4 L539.9,301.7 L543.5,311.3 L549.0,321.6 L548.2,322.3 L548.5,327.1 L550.8,332.4 L554.4,343.2 L555.1,346.5 L555.1,350.0 L553.7,362.4 L552.6,362.7 L551.3,366.5 L551.7,367.7 L549.4,370.5 L548.4,369.9 L546.1,371.0 L542.2,371.7 L541.0,370.1 L541.6,367.8 L538.8,361.2 L536.6,359.9 L534.7,360.8 L533.2,357.1 L532.8,354.1 L530.2,350.7 L529.6,348.5 L530.0,345.3 L528.6,344.7 L528.9,346.6 L527.6,347.1 L523.7,339.0 L522.1,336.9 L525.9,330.9 L523.4,331.3 L521.8,333.2 L520.2,330.2 L522.3,322.0 L522.7,315.2 L521.2,313.5 L520.8,311.3 L518.4,310.8 L515.6,307.2 L513.4,305.7 L513.2,303.5 L511.7,302.7 L510.4,300.2 L505.6,296.9 L501.5,297.7 L501.7,300.0 L500.3,299.6 L495.2,302.4 L489.7,303.0 L489.8,301.4 L488.5,299.4 L482.1,295.0 L477.4,293.1 L473.3,292.6 L469.8,292.9 L462.3,294.3 L464.1,292.1 L463.2,290.8 L463.7,288.4 L460.9,285.5 L461.3,283.5 L487.4,283.5 Z","GA":"M517.0,223.5 L514.3,226.7 L514.1,228.2 L518.3,231.5 L519.5,231.2 L521.4,234.5 L521.9,236.2 L523.8,239.3 L526.7,241.2 L528.3,244.0 L531.6,246.6 L531.5,248.3 L533.7,251.1 L537.0,253.4 L537.8,255.9 L538.0,259.1 L539.6,260.1 L541.6,264.1 L541.7,266.7 L544.5,268.0 L541.5,273.1 L540.9,275.7 L539.6,278.0 L539.5,280.4 L538.2,281.5 L537.6,287.9 L534.2,287.3 L531.4,286.1 L530.2,287.2 L530.7,290.0 L530.1,293.1 L528.6,293.1 L528.0,289.9 L512.1,288.8 L495.2,287.8 L493.5,283.5 L492.1,279.3 L493.0,275.4 L491.8,270.9 L492.9,268.3 L492.8,266.4 L494.9,264.6 L493.5,263.7 L494.0,262.2 L492.7,259.8 L491.2,255.6 L488.2,236.6 L486.0,223.7 L502.0,223.6 L510.7,223.7 L517.0,223.5 Z","HI":"M373.4,531.5 L368.8,529.6 L368.0,527.7 L368.7,522.7 L365.3,514.3 L367.9,511.5 L369.8,507.7 L368.4,505.2 L368.9,502.5 L374.2,505.6 L380.1,507.9 L383.7,511.3 L383.7,514.2 L389.2,518.9 L385.8,522.7 L379.9,524.5 L375.7,527.4 L373.4,531.5 Z M355.3,485.8 L357.5,488.8 L360.3,487.4 L366.5,490.9 L365.5,494.1 L359.3,495.6 L358.0,495.0 L357.7,491.2 L354.5,490.3 L353.3,488.2 L355.3,485.8 Z M347.8,481.8 L346.0,484.1 L341.6,484.1 L342.9,481.5 L347.8,481.8 Z M329.4,471.1 L331.5,476.2 L330.5,479.2 L326.4,479.7 L323.7,473.6 L326.1,473.5 L329.4,471.1 Z M300.6,459.4 L302.8,459.6 L303.8,461.9 L303.2,465.1 L301.0,467.2 L295.0,464.7 L295.7,461.0 L300.6,459.4 Z","ID":"M108.5,13.5 L108.5,28.9 L112.5,33.0 L112.6,37.2 L115.0,39.0 L117.5,39.6 L117.8,40.7 L122.4,44.7 L122.9,46.4 L126.2,47.9 L126.3,48.9 L129.9,48.8 L128.2,54.4 L127.8,57.9 L129.1,60.2 L126.9,61.9 L127.8,63.4 L127.1,65.1 L129.8,66.7 L132.8,64.6 L134.1,63.0 L136.3,64.4 L136.0,65.7 L137.2,68.5 L139.2,71.6 L140.7,72.6 L140.7,75.5 L142.1,76.8 L144.7,76.9 L146.3,81.8 L147.7,82.6 L149.0,81.2 L152.9,81.3 L155.7,80.0 L157.4,80.7 L160.3,80.0 L161.0,80.9 L163.5,80.3 L166.3,77.2 L168.3,79.8 L170.5,81.4 L170.5,118.5 L156.7,118.6 L133.4,118.6 L96.4,118.5 L96.4,91.0 L98.0,86.1 L97.0,84.9 L94.6,84.6 L93.7,82.6 L96.2,77.2 L97.5,76.8 L98.8,74.5 L98.6,73.1 L100.0,71.3 L100.8,68.7 L103.4,64.3 L102.4,62.2 L99.4,61.1 L97.7,58.6 L97.7,56.0 L96.0,53.3 L96.2,52.1 L96.2,32.1 L96.3,13.5 L108.5,13.5 Z","IL":"M423.6,110.8 L446.5,111.1 L458.8,111.1 L458.4,114.0 L460.3,117.3 L462.2,122.8 L462.2,158.3 L460.8,161.0 L462.4,164.2 L462.6,166.8 L461.0,168.9 L460.6,170.9 L458.4,174.1 L456.9,174.4 L457.3,176.2 L456.3,177.0 L455.6,180.5 L456.0,181.5 L454.3,183.6 L455.5,186.3 L450.4,187.7 L449.9,189.2 L451.1,191.2 L449.5,192.4 L445.0,190.1 L443.6,190.3 L441.6,192.9 L442.3,193.7 L440.3,193.6 L437.5,189.3 L438.5,188.3 L437.5,185.4 L437.5,183.1 L433.5,179.9 L432.1,180.3 L430.8,178.3 L427.1,175.3 L427.2,172.9 L429.3,169.0 L428.9,167.6 L430.2,165.8 L428.4,164.7 L425.7,164.1 L424.3,165.5 L423.3,164.6 L422.5,159.6 L418.4,156.4 L414.6,152.6 L413.0,148.0 L412.9,144.9 L413.9,142.8 L414.1,140.1 L417.6,138.5 L417.9,136.2 L419.6,134.7 L419.8,132.0 L417.7,129.9 L418.6,127.3 L423.4,126.5 L427.3,124.7 L427.7,122.4 L429.3,121.4 L429.8,118.5 L429.4,116.6 L426.6,115.1 L426.3,113.6 L423.6,110.8 Z","IN":"M481.2,122.1 L495.9,122.1 L495.9,123.1 L496.0,141.0 L495.8,161.9 L494.8,162.6 L495.8,166.7 L493.7,166.8 L491.4,168.2 L488.2,167.5 L488.3,170.5 L486.2,171.7 L485.4,173.6 L483.2,174.4 L482.1,178.1 L480.6,179.1 L477.8,177.7 L477.4,176.0 L474.7,177.9 L474.9,179.5 L472.1,180.1 L471.3,178.6 L468.1,180.1 L467.1,181.7 L464.0,179.4 L462.4,179.9 L461.3,178.9 L460.3,179.9 L457.1,180.1 L456.0,181.5 L455.6,180.5 L456.3,177.0 L457.3,176.2 L456.9,174.4 L458.4,174.1 L460.6,170.9 L461.0,168.9 L462.6,166.8 L462.4,164.2 L460.8,161.0 L462.2,158.3 L462.2,122.8 L463.4,123.8 L467.3,123.8 L470.9,122.1 L481.2,122.1 Z","IA":"M414.6,96.0 L416.5,96.0 L416.6,98.2 L418.4,99.7 L416.9,101.5 L417.3,104.9 L418.3,107.2 L422.7,109.0 L423.6,110.8 L426.3,113.6 L426.6,115.1 L429.4,116.6 L429.8,118.5 L429.3,121.4 L427.7,122.4 L427.3,124.7 L423.4,126.5 L418.6,127.3 L417.7,129.9 L419.8,132.0 L419.6,134.7 L417.9,136.2 L417.6,138.5 L414.1,140.1 L413.9,142.8 L412.6,142.3 L410.1,139.3 L408.8,139.4 L391.1,139.8 L374.1,139.9 L360.0,139.7 L358.6,137.7 L359.3,133.9 L358.0,130.5 L358.1,126.7 L355.9,125.4 L355.6,123.3 L356.3,121.5 L355.5,118.9 L353.8,117.9 L351.6,111.2 L349.3,107.9 L350.4,105.7 L350.8,102.7 L351.7,101.6 L350.2,100.2 L350.6,97.5 L349.9,96.3 L351.5,96.0 L414.6,96.0 Z","KS":"M283.9,148.5 L365.7,148.5 L366.9,149.9 L371.0,151.0 L368.2,155.4 L369.7,156.9 L371.7,160.4 L374.3,161.1 L374.3,193.5 L306.4,193.5 L282.2,193.6 L282.1,148.5 L283.9,148.5 Z","KY":"M507.1,167.0 L509.9,169.0 L511.9,167.9 L516.6,169.1 L517.9,167.6 L519.7,167.1 L520.2,169.7 L521.7,170.1 L523.3,172.1 L523.0,176.7 L524.5,179.5 L526.5,181.7 L527.1,183.5 L529.5,185.2 L531.1,185.4 L526.3,189.5 L521.8,191.7 L521.8,192.8 L520.0,193.8 L519.8,195.1 L517.4,195.7 L516.6,197.4 L510.0,199.5 L509.8,199.7 L499.2,199.6 L489.9,199.1 L487.5,199.2 L473.8,198.7 L458.2,199.0 L455.4,198.3 L455.6,201.1 L440.2,200.9 L438.7,201.1 L439.4,199.2 L441.2,199.8 L442.3,193.7 L441.6,192.9 L443.6,190.3 L445.0,190.1 L449.5,192.4 L451.1,191.2 L449.9,189.2 L450.4,187.7 L455.5,186.3 L454.3,183.6 L456.0,181.5 L457.1,180.1 L460.3,179.9 L461.3,178.9 L462.4,179.9 L464.0,179.4 L467.1,181.7 L468.1,180.1 L471.3,178.6 L472.1,180.1 L474.9,179.5 L474.7,177.9 L477.4,176.0 L477.8,177.7 L480.6,179.1 L482.1,178.1 L483.2,174.4 L485.4,173.6 L486.2,171.7 L488.3,170.5 L488.2,167.5 L491.4,168.2 L493.7,166.8 L495.8,166.7 L494.8,162.6 L495.8,161.9 L500.5,161.9 L503.0,165.1 L503.2,166.4 L507.1,167.0 Z","LA":"M386.8,253.2 L417.1,253.5 L418.2,255.2 L417.3,255.9 L417.2,258.9 L419.0,260.8 L419.3,265.2 L417.8,268.7 L414.9,270.8 L414.1,274.2 L412.9,273.8 L412.7,279.3 L411.2,279.5 L412.1,282.5 L411.2,283.5 L434.7,283.5 L433.4,288.5 L435.5,291.8 L435.9,294.2 L437.4,295.8 L433.8,297.8 L433.5,299.3 L436.5,300.3 L437.8,297.9 L440.4,300.3 L440.2,302.2 L438.7,303.0 L435.9,302.3 L436.2,303.7 L435.3,305.8 L437.6,307.7 L441.4,308.3 L442.8,310.5 L443.9,310.8 L441.9,313.4 L439.7,312.9 L437.9,310.2 L433.4,308.8 L433.4,306.3 L431.1,307.1 L431.3,309.3 L430.2,311.2 L428.6,311.6 L427.4,309.3 L424.5,309.3 L423.5,311.6 L421.6,312.2 L419.6,310.8 L417.9,310.6 L416.4,307.0 L413.6,305.3 L412.5,305.6 L411.4,302.4 L408.2,302.8 L408.1,301.0 L404.9,302.8 L405.3,304.2 L402.9,305.5 L399.1,304.8 L394.7,302.8 L391.5,301.9 L384.8,302.6 L383.9,303.2 L382.8,301.7 L385.8,296.4 L384.8,293.5 L385.7,291.9 L385.3,289.9 L386.5,288.3 L387.8,284.4 L387.6,281.2 L384.2,275.2 L384.1,271.9 L381.4,268.6 L381.4,253.2 L386.8,253.2 Z","ME":"M670.8,102.6 L669.3,101.6 L669.5,100.1 L667.5,98.4 L666.7,78.6 L666.1,69.0 L671.5,66.9 L670.6,65.8 L672.6,63.5 L674.7,62.5 L674.3,61.6 L676.3,60.2 L675.7,57.5 L676.9,53.6 L678.8,52.3 L679.6,48.1 L689.1,36.6 L691.4,37.1 L691.5,39.9 L693.1,40.9 L697.1,39.2 L699.7,39.2 L701.4,38.1 L704.9,40.5 L706.9,42.5 L707.1,59.3 L706.8,63.4 L711.1,64.4 L710.5,66.2 L711.5,67.8 L710.7,69.3 L712.4,71.6 L714.7,71.1 L717.0,76.4 L714.4,78.8 L712.9,77.9 L711.7,79.5 L709.9,79.1 L709.7,80.5 L707.4,80.4 L703.7,83.6 L702.8,81.4 L701.6,81.2 L702.2,83.6 L699.3,84.7 L698.6,82.8 L697.3,83.8 L694.1,83.8 L694.0,81.6 L692.1,82.1 L692.5,83.7 L690.7,86.9 L691.0,87.8 L688.7,89.7 L686.4,89.0 L685.1,90.9 L683.2,91.1 L681.6,92.7 L679.7,92.4 L679.1,90.7 L676.4,93.4 L677.1,95.0 L675.1,95.6 L674.9,97.0 L672.6,98.7 L670.8,102.6 Z","MD":"M605.2,179.2 L604.9,179.2 L604.6,179.2 L605.2,179.2 Z M562.0,152.7 L607.8,152.7 L608.9,171.6 L616.9,171.7 L614.5,178.1 L612.6,178.3 L609.2,179.2 L606.5,179.9 L606.6,177.4 L605.6,176.4 L607.0,175.3 L605.1,172.9 L604.5,173.9 L601.9,173.7 L601.0,171.0 L601.9,171.0 L601.9,167.5 L602.7,166.1 L601.7,161.3 L603.0,158.5 L605.1,158.0 L605.5,155.1 L603.9,155.5 L603.8,156.9 L600.6,158.8 L599.6,160.6 L599.4,164.9 L598.2,167.0 L598.7,170.4 L600.4,172.8 L600.2,174.6 L601.2,176.4 L600.6,177.6 L597.8,175.3 L593.7,174.1 L592.5,171.8 L590.2,173.1 L589.3,171.3 L591.1,169.0 L592.2,166.6 L593.8,165.1 L592.3,163.6 L591.3,164.5 L589.6,163.1 L587.1,162.4 L587.1,160.1 L585.7,158.9 L583.8,158.7 L582.4,154.5 L580.3,154.5 L578.2,153.1 L577.0,154.2 L575.0,154.1 L574.5,155.8 L570.8,154.7 L568.4,156.9 L566.7,156.4 L564.3,159.0 L561.9,160.4 L562.0,152.7 Z","MA":"M668.1,105.2 L669.4,105.4 L669.8,108.1 L669.3,110.2 L667.3,112.2 L667.3,114.5 L670.0,114.8 L671.6,117.2 L671.3,119.1 L672.7,119.6 L672.8,121.3 L676.3,122.8 L680.3,121.4 L679.4,123.4 L673.5,125.2 L671.3,125.3 L670.0,123.9 L668.0,124.3 L667.9,125.4 L665.6,126.0 L664.7,123.3 L664.3,122.8 L663.0,121.8 L662.4,118.2 L660.5,118.2 L657.2,118.4 L657.2,118.2 L641.7,117.9 L636.3,117.7 L636.0,117.2 L639.0,107.3 L649.1,107.6 L663.5,108.1 L664.8,106.7 L668.1,105.2 Z","MI":"M512.7,122.5 L495.9,123.1 L495.9,122.1 L481.2,122.1 L470.9,122.1 L473.4,120.1 L475.1,116.8 L476.7,114.7 L477.8,111.8 L478.5,107.7 L478.3,103.3 L474.6,94.6 L475.7,91.3 L474.9,87.4 L477.8,83.3 L478.4,80.0 L478.0,78.2 L480.0,77.4 L480.3,74.9 L483.5,74.3 L485.9,71.6 L485.7,77.0 L487.0,77.2 L488.6,74.5 L488.7,69.9 L489.7,68.8 L493.1,68.0 L492.0,64.8 L494.3,62.1 L497.1,62.0 L500.2,63.7 L503.2,63.9 L504.7,66.1 L507.1,66.2 L510.9,68.2 L512.3,68.1 L514.4,71.3 L512.7,73.1 L514.3,75.3 L514.9,77.8 L514.2,83.4 L511.7,84.8 L511.1,87.7 L508.1,88.7 L506.4,92.1 L507.1,93.4 L510.0,94.7 L512.3,92.8 L515.1,88.9 L519.3,87.4 L521.4,88.6 L522.7,90.7 L524.0,97.0 L524.2,100.1 L525.6,103.9 L524.3,109.3 L522.3,110.1 L522.2,108.1 L520.8,108.7 L519.3,113.2 L516.8,115.0 L516.0,118.4 L512.9,121.3 L512.7,122.5 Z M487.2,62.5 L487.4,64.3 L485.8,64.7 L486.5,62.1 L487.2,62.5 Z M461.4,72.1 L459.5,70.5 L460.7,68.4 L457.7,68.0 L458.9,66.0 L459.0,63.4 L456.5,61.6 L455.0,59.7 L449.7,58.2 L448.1,58.7 L442.8,56.5 L430.0,53.4 L428.7,50.9 L426.4,50.0 L431.2,48.4 L433.4,46.6 L438.8,45.9 L442.3,43.6 L444.0,43.6 L445.3,42.0 L449.2,39.8 L451.2,37.9 L454.1,36.7 L456.9,37.7 L452.0,42.3 L450.8,43.9 L450.9,46.7 L453.3,44.6 L457.5,44.9 L460.9,46.4 L463.9,50.5 L465.5,51.2 L468.6,50.5 L469.4,51.5 L472.5,51.9 L479.1,48.5 L482.6,48.2 L487.2,48.3 L490.3,47.2 L492.7,47.1 L493.2,51.3 L495.6,51.9 L498.1,51.2 L499.1,52.2 L500.7,51.0 L504.3,50.5 L504.4,55.8 L506.0,58.0 L508.5,58.6 L508.7,57.1 L511.1,57.1 L512.4,58.7 L511.3,59.8 L504.5,58.8 L501.3,59.5 L497.7,57.7 L496.7,59.3 L497.2,60.7 L495.6,60.4 L493.3,58.4 L489.3,57.1 L487.3,57.0 L485.3,59.0 L482.1,59.5 L478.5,59.1 L477.1,59.9 L476.8,61.6 L472.9,63.0 L473.1,61.0 L471.4,60.6 L470.7,62.6 L467.9,62.7 L466.6,63.6 L464.7,67.1 L461.1,71.7 L461.4,72.1 Z M446.3,28.9 L443.2,30.7 L441.6,31.0 L441.7,29.4 L449.5,25.9 L448.0,28.4 L446.3,28.9 Z","MN":"M406.5,47.9 L405.6,47.3 L403.1,48.5 L403.1,57.4 L402.3,58.3 L398.8,59.5 L395.9,62.7 L395.7,64.8 L397.2,65.0 L398.7,66.9 L397.3,69.2 L397.6,71.7 L396.7,77.2 L400.0,80.0 L402.5,80.2 L403.8,81.8 L407.6,83.5 L408.2,85.5 L411.8,88.0 L413.7,88.6 L416.1,91.9 L415.8,94.3 L416.5,96.0 L414.6,96.0 L351.5,96.0 L351.5,69.0 L348.7,67.3 L346.5,64.4 L349.9,61.2 L350.2,59.5 L349.7,53.5 L348.2,51.9 L347.2,48.7 L347.4,44.6 L346.9,44.0 L346.5,34.4 L344.1,29.3 L343.1,26.4 L342.7,20.3 L343.5,18.3 L341.9,13.5 L367.6,13.5 L367.6,7.7 L370.1,7.9 L371.7,9.1 L373.3,16.9 L374.6,17.8 L378.7,18.0 L379.2,18.8 L383.9,19.1 L384.5,20.7 L388.5,20.3 L388.5,19.7 L391.7,18.8 L394.5,19.2 L397.7,20.4 L398.6,22.0 L400.4,21.8 L402.1,25.2 L402.9,23.8 L406.1,23.1 L406.6,24.5 L410.3,25.5 L410.3,26.8 L412.1,27.9 L415.8,27.3 L418.1,25.8 L421.1,24.9 L422.2,27.1 L424.3,26.6 L426.8,27.1 L429.8,26.8 L433.1,28.7 L436.3,28.4 L436.0,29.2 L431.9,31.1 L426.1,32.6 L422.4,34.1 L417.0,38.0 L414.7,40.4 L411.2,43.1 L405.6,46.7 L406.5,47.9 Z","MS":"M450.5,223.6 L453.8,223.6 L455.1,225.1 L453.3,241.6 L450.5,270.1 L451.4,293.0 L450.1,293.6 L447.1,293.3 L445.9,292.3 L442.9,293.0 L438.7,294.7 L437.4,295.8 L435.9,294.2 L435.5,291.8 L433.4,288.5 L434.7,283.5 L411.2,283.5 L412.1,282.5 L411.2,279.5 L412.7,279.3 L412.9,273.8 L414.1,274.2 L414.9,270.8 L417.8,268.7 L419.3,265.2 L419.0,260.8 L417.2,258.9 L417.3,255.9 L418.2,255.2 L417.1,253.5 L418.0,251.4 L417.3,248.3 L418.4,247.1 L416.2,245.1 L418.2,240.5 L420.5,238.1 L419.7,236.5 L422.3,234.0 L422.2,233.0 L424.5,232.2 L424.3,229.2 L425.6,228.6 L426.4,226.0 L428.4,224.9 L427.7,223.6 L450.5,223.6 Z","MO":"M408.8,139.4 L410.1,139.3 L412.6,142.3 L413.9,142.8 L412.9,144.9 L413.0,148.0 L414.6,152.6 L418.4,156.4 L422.5,159.6 L423.3,164.6 L424.3,165.5 L425.7,164.1 L428.4,164.7 L430.2,165.8 L428.9,167.6 L429.3,169.0 L427.2,172.9 L427.1,175.3 L430.8,178.3 L432.1,180.3 L433.5,179.9 L437.5,183.1 L437.5,185.4 L438.5,188.3 L437.5,189.3 L440.3,193.6 L442.3,193.7 L441.2,199.8 L439.4,199.2 L438.7,201.1 L437.9,201.1 L437.2,201.1 L437.3,204.8 L434.9,208.5 L426.8,208.5 L428.8,205.7 L430.7,203.9 L429.6,201.1 L376.0,201.0 L374.3,201.0 L374.3,193.5 L374.3,161.1 L371.7,160.4 L369.7,156.9 L368.2,155.4 L371.0,151.0 L366.9,149.9 L365.7,148.5 L362.7,144.5 L360.0,139.7 L374.1,139.9 L391.1,139.8 L408.8,139.4 Z","MT":"M257.3,13.5 L257.4,30.6 L257.3,59.3 L257.4,73.6 L257.2,73.6 L234.2,73.5 L194.9,73.5 L170.5,73.5 L170.5,81.4 L168.3,79.8 L166.3,77.2 L163.5,80.3 L161.0,80.9 L160.3,80.0 L157.4,80.7 L155.7,80.0 L152.9,81.3 L149.0,81.2 L147.7,82.6 L146.3,81.8 L144.7,76.9 L142.1,76.8 L140.7,75.5 L140.7,72.6 L139.2,71.6 L137.2,68.5 L136.0,65.7 L136.3,64.4 L134.1,63.0 L132.8,64.6 L129.8,66.7 L127.1,65.1 L127.8,63.4 L126.9,61.9 L129.1,60.2 L127.8,57.9 L128.2,54.4 L129.9,48.8 L126.3,48.9 L126.2,47.9 L122.9,46.4 L122.4,44.7 L117.8,40.7 L117.5,39.6 L115.0,39.0 L112.6,37.2 L112.5,33.0 L108.5,28.9 L108.5,13.5 L164.9,13.6 L190.3,13.5 L257.3,13.5 Z","NE":"M266.3,103.5 L287.3,103.5 L326.1,103.5 L326.5,104.3 L332.9,107.0 L334.4,105.5 L336.2,105.8 L342.0,105.8 L348.5,108.6 L349.4,110.8 L351.6,111.2 L353.8,117.9 L355.5,118.9 L356.3,121.5 L355.6,123.3 L355.9,125.4 L358.1,126.7 L358.0,130.5 L359.3,133.9 L358.6,137.7 L360.0,139.7 L362.7,144.5 L365.7,148.5 L283.9,148.5 L282.1,148.5 L282.1,133.4 L257.3,133.4 L257.3,103.5 L266.3,103.5 Z","NV":"M96.4,118.5 L133.4,118.6 L133.3,193.5 L133.3,205.6 L132.0,208.1 L130.8,208.2 L129.3,206.4 L124.8,207.0 L125.5,215.8 L126.5,218.6 L126.8,221.4 L126.1,223.5 L111.0,208.9 L102.4,201.0 L90.5,190.2 L75.5,177.0 L59.5,163.5 L59.6,144.5 L59.5,118.6 L75.7,118.7 L96.4,118.5 Z","NH":"M666.1,69.0 L666.7,78.6 L667.5,98.4 L669.5,100.1 L669.3,101.6 L670.8,102.6 L669.4,105.4 L668.1,105.2 L664.8,106.7 L663.5,108.1 L649.1,107.6 L648.0,106.4 L648.1,104.2 L649.2,103.4 L649.1,101.2 L650.0,94.9 L652.2,92.0 L653.3,88.6 L654.4,87.4 L654.3,83.7 L658.4,82.3 L660.5,79.7 L659.3,77.2 L661.0,74.8 L660.9,73.3 L662.6,69.4 L665.5,69.9 L666.1,69.0 Z","NJ":"M627.0,131.4 L631.1,133.5 L629.6,137.9 L627.6,138.9 L626.5,141.2 L629.9,142.3 L630.2,144.0 L628.7,152.1 L624.8,158.1 L622.3,159.8 L620.1,163.6 L618.9,161.1 L615.3,159.9 L610.9,156.6 L610.6,154.4 L610.6,154.1 L611.2,153.2 L612.4,151.4 L615.7,150.2 L615.9,149.1 L619.7,146.6 L620.3,145.3 L616.8,142.2 L616.7,140.3 L615.1,139.8 L615.0,138.1 L616.9,135.5 L615.8,133.9 L619.0,130.8 L619.7,129.2 L621.3,128.1 L627.0,131.4 Z","NM":"M215.5,193.5 L222.4,193.6 L253.7,193.6 L270.3,193.5 L270.3,201.0 L269.8,201.0 L269.8,238.3 L269.5,253.5 L269.5,268.5 L225.5,268.5 L225.1,270.0 L226.6,271.7 L205.7,271.7 L205.7,278.5 L195.3,278.5 L195.4,193.5 L215.5,193.5 Z","NY":"M638.1,73.3 L638.2,76.4 L637.5,79.2 L638.7,81.9 L638.3,84.8 L636.9,87.8 L638.0,92.0 L637.3,93.2 L639.3,95.7 L638.9,106.0 L639.0,107.3 L636.0,117.2 L636.3,117.7 L635.5,129.1 L636.4,130.3 L633.3,132.0 L634.2,133.7 L639.5,134.9 L640.6,134.0 L645.1,134.0 L647.4,133.5 L651.2,131.1 L651.5,132.9 L653.5,133.6 L648.9,135.8 L639.3,139.1 L635.3,139.8 L632.7,139.6 L630.7,140.3 L629.6,137.9 L631.1,133.5 L627.0,131.4 L621.3,128.1 L620.7,127.0 L618.8,127.0 L616.6,124.4 L616.9,122.2 L615.4,120.5 L614.4,120.5 L613.1,118.5 L558.5,118.5 L558.5,114.7 L558.5,114.5 L566.1,110.2 L567.3,108.1 L569.7,106.7 L568.8,104.2 L567.8,103.7 L567.0,99.6 L574.3,97.9 L580.7,98.0 L583.3,98.4 L586.1,100.0 L587.9,99.3 L593.2,99.4 L596.5,98.4 L600.0,95.7 L602.2,95.6 L602.3,91.5 L603.4,89.1 L600.6,87.4 L601.2,85.5 L606.2,83.0 L608.0,80.8 L614.0,75.8 L619.7,73.2 L628.1,73.6 L638.1,73.3 Z","NC":"M543.4,200.1 L551.9,200.3 L561.6,200.4 L606.7,200.2 L608.2,206.2 L604.7,205.7 L604.2,206.4 L600.0,207.3 L599.4,208.1 L596.6,208.4 L596.8,209.4 L600.2,208.7 L600.6,209.4 L604.4,208.6 L605.6,210.0 L607.8,209.4 L608.7,213.0 L607.9,214.8 L606.4,214.9 L603.3,218.6 L599.1,218.8 L598.5,221.3 L600.2,223.9 L601.7,224.4 L599.0,228.6 L596.8,228.1 L592.8,228.5 L590.1,229.4 L585.8,232.3 L582.4,236.1 L580.7,240.8 L578.1,239.7 L573.6,240.7 L559.5,226.4 L545.6,226.2 L545.8,224.5 L543.9,221.9 L542.6,222.8 L542.6,221.3 L527.3,220.5 L523.9,221.1 L521.2,222.5 L517.0,223.5 L510.7,223.7 L502.0,223.6 L502.3,220.1 L504.7,219.8 L505.7,217.3 L508.7,215.1 L512.1,215.0 L515.2,212.7 L518.4,211.9 L521.1,208.5 L522.8,207.5 L523.1,209.0 L528.0,206.1 L530.3,206.7 L531.8,203.9 L534.1,203.2 L534.7,199.7 L543.4,200.1 Z","ND":"M341.9,13.5 L343.5,18.3 L342.7,20.3 L343.1,26.4 L344.1,29.3 L346.5,34.4 L346.9,44.0 L347.4,44.6 L347.2,48.7 L348.2,51.9 L349.7,53.5 L350.2,59.5 L257.3,59.3 L257.4,30.6 L257.3,13.5 L341.9,13.5 Z","OH":"M549.1,118.8 L549.1,138.9 L547.3,139.8 L548.1,141.4 L548.1,143.7 L546.4,147.3 L545.2,152.8 L540.4,157.7 L538.8,158.3 L537.5,157.3 L536.0,159.5 L534.6,159.4 L533.1,162.3 L533.4,164.0 L532.1,165.4 L530.3,163.1 L528.0,166.7 L528.6,169.0 L527.1,169.8 L526.6,171.8 L523.3,172.1 L521.7,170.1 L520.2,169.7 L519.7,167.1 L517.9,167.6 L516.6,169.1 L511.9,167.9 L509.9,169.0 L507.1,167.0 L503.2,166.4 L503.0,165.1 L500.5,161.9 L495.8,161.9 L496.0,141.0 L495.9,123.1 L512.7,122.5 L517.5,124.6 L519.1,125.8 L520.4,124.7 L523.1,127.0 L524.8,127.8 L530.5,125.8 L533.9,126.2 L537.6,123.4 L543.0,120.7 L549.1,118.8 L549.1,118.8 Z","OK":"M306.4,193.5 L374.3,193.5 L374.3,201.0 L376.6,217.6 L375.9,243.9 L371.2,242.3 L369.9,240.6 L366.7,239.1 L365.9,240.4 L362.7,240.3 L362.1,239.5 L359.1,241.0 L357.9,240.2 L355.3,240.9 L352.8,243.2 L351.9,241.9 L349.3,240.8 L346.6,240.8 L345.7,239.1 L342.6,242.5 L341.5,240.6 L340.1,241.1 L339.0,239.9 L336.1,238.8 L333.9,240.7 L333.0,238.7 L331.2,238.4 L330.2,236.8 L327.8,236.1 L326.3,237.5 L325.2,236.3 L322.8,236.5 L320.1,235.1 L317.6,235.3 L316.7,232.4 L312.7,232.3 L311.3,232.8 L308.5,229.9 L307.5,230.1 L307.5,201.0 L285.0,201.0 L270.3,201.0 L270.3,193.5 L282.2,193.6 L306.4,193.5 Z","OR":"M19.7,55.9 L20.9,55.7 L23.5,57.3 L24.7,59.1 L25.3,63.6 L31.7,65.3 L37.1,62.9 L40.5,62.6 L44.4,63.4 L44.8,64.4 L51.6,62.3 L53.2,63.0 L56.9,62.6 L60.0,61.1 L65.4,59.8 L70.4,59.5 L72.1,58.5 L97.7,58.6 L99.4,61.1 L102.4,62.2 L103.4,64.3 L100.8,68.7 L100.0,71.3 L98.6,73.1 L98.8,74.5 L97.5,76.8 L96.2,77.2 L93.7,82.6 L94.6,84.6 L97.0,84.9 L98.0,86.1 L96.4,91.0 L96.4,118.5 L75.7,118.7 L59.5,118.6 L46.7,118.6 L30.0,118.3 L19.4,118.4 L7.3,118.5 L5.5,116.8 L4.6,111.9 L4.8,108.5 L3.1,105.9 L4.3,103.5 L5.2,99.4 L7.0,95.2 L7.8,91.4 L9.2,78.6 L9.0,76.9 L10.2,71.3 L10.7,63.6 L10.0,59.3 L10.6,56.8 L15.6,54.6 L17.7,56.3 L19.7,55.9 Z","PA":"M558.5,114.7 L558.5,118.5 L613.1,118.5 L614.4,120.5 L615.4,120.5 L616.9,122.2 L616.6,124.4 L618.8,127.0 L620.7,127.0 L621.3,128.1 L619.7,129.2 L619.0,130.8 L615.8,133.9 L616.9,135.5 L615.0,138.1 L615.1,139.8 L616.7,140.3 L616.8,142.2 L620.3,145.3 L619.7,146.6 L615.9,149.1 L615.7,150.2 L612.4,151.4 L609.9,151.0 L607.8,152.7 L562.0,152.7 L549.1,152.7 L549.1,138.9 L549.1,118.8 L549.1,118.8 L551.4,118.0 L558.5,114.5 L558.5,114.7 Z","RI":"M664.7,123.3 L665.6,126.0 L663.2,126.4 L664.7,123.3 Z M660.5,118.2 L662.4,118.2 L663.0,121.8 L664.3,122.8 L662.8,122.6 L661.6,124.8 L661.1,127.9 L656.5,128.7 L657.2,127.3 L657.2,118.4 L660.5,118.2 Z","SC":"M521.2,222.5 L523.9,221.1 L527.3,220.5 L542.6,221.3 L542.6,222.8 L543.9,221.9 L545.8,224.5 L545.6,226.2 L559.5,226.4 L573.6,240.7 L571.4,241.5 L568.7,243.9 L566.1,247.8 L565.6,250.9 L563.5,253.4 L560.7,253.4 L560.1,255.2 L557.2,257.2 L555.5,259.3 L553.0,260.2 L550.2,262.5 L549.9,263.6 L547.3,264.8 L544.5,268.0 L541.7,266.7 L541.6,264.1 L539.6,260.1 L538.0,259.1 L537.8,255.9 L537.0,253.4 L533.7,251.1 L531.5,248.3 L531.6,246.6 L528.3,244.0 L526.7,241.2 L523.8,239.3 L521.9,236.2 L521.4,234.5 L519.5,231.2 L518.3,231.5 L514.1,228.2 L514.3,226.7 L517.0,223.5 L521.2,222.5 Z","SD":"M257.3,59.3 L350.2,59.5 L349.9,61.2 L346.5,64.4 L348.7,67.3 L351.5,69.0 L351.5,96.0 L349.9,96.3 L350.6,97.5 L350.2,100.2 L351.7,101.6 L350.8,102.7 L350.4,105.7 L349.3,107.9 L351.6,111.2 L349.4,110.8 L348.5,108.6 L342.0,105.8 L336.2,105.8 L334.4,105.5 L332.9,107.0 L326.5,104.3 L326.1,103.5 L287.3,103.5 L266.3,103.5 L257.3,103.5 L257.2,73.6 L257.4,73.6 L257.3,59.3 Z","TN":"M455.6,201.1 L455.4,198.3 L458.2,199.0 L473.8,198.7 L487.5,199.2 L489.9,199.1 L499.2,199.6 L509.8,199.7 L510.0,199.5 L534.7,199.7 L534.1,203.2 L531.8,203.9 L530.3,206.7 L528.0,206.1 L523.1,209.0 L522.8,207.5 L521.1,208.5 L518.4,211.9 L515.2,212.7 L512.1,215.0 L508.7,215.1 L505.7,217.3 L504.7,219.8 L502.3,220.1 L502.0,223.6 L486.0,223.7 L464.3,223.5 L453.8,223.6 L450.5,223.6 L427.7,223.6 L428.9,223.2 L430.1,220.5 L429.9,216.9 L432.2,214.4 L432.6,212.1 L434.5,211.3 L434.9,208.5 L437.3,204.8 L437.2,201.1 L437.9,201.1 L438.7,201.1 L440.2,200.9 L455.6,201.1 Z","TX":"M285.0,201.0 L307.5,230.1 L311.3,232.8 L316.7,232.4 L320.1,235.1 L325.2,236.3 L327.8,236.1 L331.2,238.4 L333.9,240.7 L339.0,239.9 L341.5,240.6 L345.7,239.1 L349.3,240.8 L352.8,243.2 L357.9,240.2 L362.1,239.5 L365.9,240.4 L369.9,240.6 L375.9,243.9 L379.6,244.6 L381.4,253.2 L384.1,271.9 L387.6,281.2 L386.5,288.3 L385.7,291.9 L385.8,296.4 L383.9,303.2 L375.4,305.3 L372.7,301.7 L369.9,303.0 L370.6,306.0 L368.5,311.8 L357.3,319.4 L354.3,319.8 L351.2,319.5 L348.9,318.0 L349.8,323.1 L347.2,325.1 L341.5,333.1 L338.4,338.1 L339.4,339.6 L337.8,343.7 L338.9,347.1 L340.6,353.2 L342.0,358.6 L336.7,358.2 L329.9,357.6 L324.0,354.9 L319.5,352.3 L316.6,345.9 L314.7,340.9 L314.0,336.3 L311.1,333.7 L308.3,328.8 L303.9,324.3 L301.3,318.5 L299.2,312.0 L295.0,307.9 L291.9,305.5 L284.6,301.4 L278.5,300.5 L274.9,302.5 L271.3,310.6 L268.9,313.7 L263.8,311.5 L254.6,305.8 L249.5,299.6 L247.3,292.7 L245.4,288.2 L238.0,282.2 L233.7,278.0 L228.4,272.5 L225.1,270.0 L269.5,268.5 L269.8,238.3 L270.3,201.0 L285.0,201.0 Z","UT":"M156.7,118.6 L170.5,118.5 L170.5,133.5 L195.3,133.5 L195.3,161.6 L195.2,174.4 L195.4,176.0 L195.4,193.5 L177.3,193.4 L133.3,193.5 L133.4,118.6 L156.7,118.6 Z","VT":"M660.9,73.3 L661.0,74.8 L659.3,77.2 L660.5,79.7 L658.4,82.3 L654.3,83.7 L654.4,87.4 L653.3,88.6 L652.2,92.0 L650.0,94.9 L649.1,101.2 L649.2,103.4 L648.1,104.2 L648.0,106.4 L649.1,107.6 L639.0,107.3 L638.9,106.0 L639.3,95.7 L637.3,93.2 L638.0,92.0 L636.9,87.8 L638.3,84.8 L638.7,81.9 L637.5,79.2 L638.2,76.4 L638.1,73.3 L650.9,73.5 L660.9,73.3 Z","VA":"M612.6,178.3 L614.5,178.1 L612.9,180.6 L611.2,181.5 L610.1,185.0 L607.6,190.5 L605.5,191.7 L604.8,189.6 L605.9,185.0 L609.2,179.2 L612.6,178.3 Z M604.9,179.2 L605.2,179.2 L604.6,179.2 L604.9,179.2 Z M576.0,156.5 L582.4,161.5 L583.8,158.7 L585.7,158.9 L587.1,160.1 L587.1,162.4 L589.6,163.1 L591.3,164.5 L592.2,166.6 L591.1,169.0 L589.6,169.7 L588.7,171.8 L589.2,173.4 L592.6,172.9 L593.2,175.3 L597.5,176.2 L598.7,178.1 L602.2,180.2 L600.6,184.4 L602.1,187.7 L600.4,189.2 L600.2,191.1 L601.7,192.3 L600.0,194.1 L597.4,191.7 L596.8,192.5 L599.1,194.2 L605.2,194.6 L606.7,200.2 L561.6,200.4 L551.9,200.3 L543.4,200.1 L534.7,199.7 L510.0,199.5 L516.6,197.4 L517.4,195.7 L519.8,195.1 L520.0,193.8 L521.8,192.8 L521.8,191.7 L526.3,189.5 L531.1,185.4 L530.9,186.7 L532.6,189.2 L534.7,190.5 L536.3,190.4 L538.6,188.4 L540.3,190.0 L543.5,189.1 L549.2,186.3 L549.6,187.2 L551.8,185.9 L551.9,183.1 L553.2,180.8 L555.5,178.5 L556.5,175.8 L558.9,173.0 L559.9,169.6 L562.0,171.6 L564.0,172.3 L565.3,171.1 L568.0,165.7 L569.5,167.0 L575.3,161.0 L576.0,156.5 Z","WA":"M96.3,13.5 L96.2,32.1 L96.2,52.1 L96.0,53.3 L97.7,56.0 L97.7,58.6 L72.1,58.5 L70.4,59.5 L65.4,59.8 L60.0,61.1 L56.9,62.6 L53.2,63.0 L51.6,62.3 L44.8,64.4 L44.4,63.4 L40.5,62.6 L37.1,62.9 L31.7,65.3 L25.3,63.6 L24.7,59.1 L23.5,57.3 L20.9,55.7 L19.7,55.9 L17.7,56.3 L15.6,54.6 L13.3,54.0 L11.5,54.9 L9.1,53.6 L9.6,51.5 L11.2,50.5 L8.7,47.3 L7.0,39.2 L6.0,38.1 L4.6,32.4 L2.2,30.2 L1.2,25.7 L2.5,22.8 L5.0,24.2 L10.1,26.1 L13.6,26.0 L17.1,26.7 L20.3,26.0 L21.9,27.3 L24.8,27.2 L26.8,30.5 L28.3,30.3 L28.6,34.7 L29.5,38.7 L30.7,38.3 L29.5,34.9 L29.8,31.5 L31.9,28.0 L30.2,26.6 L30.1,24.2 L28.9,21.5 L29.5,19.5 L28.7,17.2 L26.7,16.9 L24.9,15.1 L25.3,13.5 L96.3,13.5 Z M25.8,23.8 L27.4,23.2 L27.2,26.2 L25.2,25.1 L25.8,23.8 Z M22.0,19.7 L23.4,17.8 L25.2,20.2 L24.7,22.2 L21.8,21.6 L22.0,19.7 Z","WV":"M549.1,138.9 L549.1,152.7 L562.0,152.7 L561.9,160.4 L564.3,159.0 L566.7,156.4 L568.4,156.9 L570.8,154.7 L574.5,155.8 L575.0,154.1 L577.0,154.2 L578.2,153.1 L580.3,154.5 L582.4,154.5 L583.8,158.7 L582.4,161.5 L576.0,156.5 L575.3,161.0 L569.5,167.0 L568.0,165.7 L565.3,171.1 L564.0,172.3 L562.0,171.6 L559.9,169.6 L558.9,173.0 L556.5,175.8 L555.5,178.5 L553.2,180.8 L551.9,183.1 L551.8,185.9 L549.6,187.2 L549.2,186.3 L543.5,189.1 L540.3,190.0 L538.6,188.4 L536.3,190.4 L534.7,190.5 L532.6,189.2 L530.9,186.7 L531.1,185.4 L529.5,185.2 L527.1,183.5 L526.5,181.7 L524.5,179.5 L523.0,176.7 L523.3,172.1 L526.6,171.8 L527.1,169.8 L528.6,169.0 L528.0,166.7 L530.3,163.1 L532.1,165.4 L533.4,164.0 L533.1,162.3 L534.6,159.4 L536.0,159.5 L537.5,157.3 L538.8,158.3 L540.4,157.7 L545.2,152.8 L546.4,147.3 L548.1,143.7 L548.1,141.4 L547.3,139.8 L549.1,138.9 Z","WI":"M426.4,50.0 L428.7,50.9 L430.0,53.4 L442.8,56.5 L448.1,58.7 L449.7,58.2 L455.0,59.7 L456.5,61.6 L459.0,63.4 L458.9,66.0 L457.7,68.0 L460.7,68.4 L459.5,70.5 L461.4,72.1 L460.9,73.9 L458.6,74.2 L456.5,77.7 L455.8,80.0 L457.2,80.5 L459.1,78.9 L461.1,75.9 L463.7,74.8 L465.8,71.0 L468.3,70.2 L468.1,72.2 L466.4,74.0 L462.9,80.2 L462.0,83.7 L462.0,86.1 L460.7,86.9 L459.6,90.3 L460.0,93.2 L458.9,95.1 L457.4,99.8 L457.7,103.5 L459.2,106.7 L458.8,111.1 L446.5,111.1 L423.6,110.8 L422.7,109.0 L418.3,107.2 L417.3,104.9 L416.9,101.5 L418.4,99.7 L416.6,98.2 L416.5,96.0 L415.8,94.3 L416.1,91.9 L413.7,88.6 L411.8,88.0 L408.2,85.5 L407.6,83.5 L403.8,81.8 L402.5,80.2 L400.0,80.0 L396.7,77.2 L397.6,71.7 L397.3,69.2 L398.7,66.9 L397.2,65.0 L395.7,64.8 L395.9,62.7 L398.8,59.5 L402.3,58.3 L403.1,57.4 L403.1,48.5 L405.6,47.3 L406.5,47.9 L409.3,48.1 L417.9,45.5 L421.1,44.1 L422.2,45.2 L420.5,47.2 L424.6,49.7 L426.4,50.0 Z","WY":"M194.9,73.5 L234.2,73.5 L257.2,73.6 L257.3,103.5 L257.3,133.4 L236.5,133.5 L209.3,133.4 L195.3,133.5 L170.5,133.5 L170.5,118.5 L170.5,81.4 L170.5,73.5 L194.9,73.5 Z","PR":"M713.5,540.3 L698.6,539.3 L691.6,542.8 L688.8,540.8 L678.5,541.6 L681.0,530.7 L675.7,522.9 L683.7,515.9 L690.0,517.1 L715.2,517.1 L741.4,519.7 L751.0,522.7 L751.3,530.2 L746.5,531.0 L741.7,538.8 L723.3,542.8 L713.5,540.3 Z"};
+var STATE_LABELS = {WA:[58,48],OR:[52,98],CA:[56,218],NV:[104,178],ID:[126,84],MT:[186,48],WY:[210,108],UT:[172,162],AZ:[140,248],NM:[236,242],CO:[236,172],ND:[330,42],SD:[326,88],NE:[330,126],KS:[340,172],OK:[340,228],TX:[324,308],MN:[394,58],IA:[396,122],MO:[414,178],AR:[414,232],LA:[418,296],WI:[440,74],IL:[440,162],MS:[434,268],MI:[486,92],IN:[478,158],KY:[492,188],TN:[478,216],AL:[474,272],OH:[526,152],GA:[520,268],FL:[540,338],SC:[548,242],NC:[572,218],VA:[574,182],WV:[552,172],PA:[598,136],NY:[612,100],ME:[694,62],AK:[118,468],HI:[352,552],PR:[712,556]};
+var CALLOUTS = [["VT",650,92,"Vermont"],["NH",664,86,"New Hampshire"],["MA",663,117,"Massachusetts"],["RI",666,127,"Rhode Island"],["CT",652,131,"Connecticut"],["NJ",625,149,"New Jersey"],["DE",617,161,"Delaware"],["MD",600,169,"Maryland"],["DC",596,171,"District of Columbia"]];
+var TERR_SHAPES = {
+ GU:"M30,8 L64,3 L86,13 L82,27 L60,33 L54,49 L37,57 L27,39 L23,21 Z",
+ AS:"M12,31 L33,20 L57,21 L79,29 L73,41 L44,45 L21,43 Z M91,17 L101,15 L103,22 L93,26 Z",
+ MP:"M54,4 L62,3 L64,15 L57,25 L50,15 Z M43,31 L52,30 L53,39 L45,41 Z M22,47 L31,45 L33,53 L24,55 Z",
+ VI:"M14,20 L43,16 L50,25 L33,31 L16,29 Z M57,18 L76,16 L81,23 L63,27 Z M42,42 L77,38 L86,47 L57,53 L42,50 Z"
+};
+var stateList = document.getElementById("stateList");
+STATES.forEach(function(s){ var o = document.createElement("option"); o.value = s[1]; stateList.appendChild(o); });
+var SVGNS = "http://www.w3.org/2000/svg";
+var usMap = document.getElementById("usMap");
+var mapTip = document.getElementById("mapTip");
+var mapWrap = document.getElementById("mapWrap");
+function nameFor(code){ var n = code; STATES.forEach(function(x){ if (x[0]===code) n = x[1]; }); return n; }
+function showTip(code, evt){
+  mapTip.textContent = nameFor(code);
+  var r = mapWrap.getBoundingClientRect();
+  var cx = evt && evt.clientX ? evt.clientX - r.left : r.width/2;
+  var cy = evt && evt.clientY ? evt.clientY - r.top : 20;
+  mapTip.style.left = cx + "px"; mapTip.style.top = cy + "px";
+  mapTip.classList.add("show");
+}
+function hideTip(){ mapTip.classList.remove("show"); }
+Object.keys(STATE_PATHS).forEach(function(code){
+  var path = document.createElementNS(SVGNS, "path");
+  path.setAttribute("d", STATE_PATHS[code]);
+  path.setAttribute("class", "state-path" + (code==="TN" ? " verified" : ""));
+  path.setAttribute("tabindex", "0");
+  path.setAttribute("role", "button");
+  path.setAttribute("aria-label", nameFor(code));
+  path.dataset.code = code;
+  var ttl = document.createElementNS(SVGNS, "title"); ttl.textContent = nameFor(code); path.appendChild(ttl);
+  path.addEventListener("click", function(){ selectState(code, true); });
+  path.addEventListener("keydown", function(e){ if (e.key==="Enter" || e.key===" "){ e.preventDefault(); selectState(code, true); } });
+  path.addEventListener("mouseenter", function(e){ showTip(code, e); });
+  path.addEventListener("mousemove", function(e){ showTip(code, e); });
+  path.addEventListener("mouseleave", hideTip);
+  path.addEventListener("focus", function(){ var b = path.getBBox(); var r = mapWrap.getBoundingClientRect(); var sx = r.width/960; mapTip.textContent = nameFor(code); mapTip.style.left = ((b.x + b.width/2)*sx) + "px"; mapTip.style.top = (b.y*(r.height/580)) + "px"; mapTip.classList.add("show"); });
+  path.addEventListener("blur", hideTip);
+  usMap.appendChild(path);
+});
+Object.keys(STATE_LABELS).forEach(function(code){
+  var tx = document.createElementNS(SVGNS, "text");
+  tx.setAttribute("x", STATE_LABELS[code][0]); tx.setAttribute("y", STATE_LABELS[code][1]);
+  tx.setAttribute("class", "state-label"); tx.textContent = code;
+  usMap.appendChild(tx);
+});
+CALLOUTS.forEach(function(c, i){
+  var y = 46 + i*27;
+  var line = document.createElementNS(SVGNS, "line");
+  line.setAttribute("x1", c[1]); line.setAttribute("y1", c[2]); line.setAttribute("x2", 772); line.setAttribute("y2", y-4);
+  line.setAttribute("class", "callout-line"); usMap.appendChild(line);
+  var dot = document.createElementNS(SVGNS, "circle");
+  dot.setAttribute("cx", c[1]); dot.setAttribute("cy", c[2]); dot.setAttribute("r", 2.6); dot.setAttribute("class", "callout-dot"); usMap.appendChild(dot);
+  var g = document.createElementNS(SVGNS, "g");
+  g.setAttribute("class", "callout"); g.setAttribute("tabindex", "0"); g.setAttribute("role", "button");
+  g.setAttribute("aria-label", c[3]); g.dataset.code = c[0];
+  var t1 = document.createElementNS(SVGNS, "text");
+  t1.setAttribute("x", 780); t1.setAttribute("y", y);
+  var sp = document.createElementNS(SVGNS, "tspan"); sp.setAttribute("class", "code"); sp.textContent = c[0] + "  ";
+  var sp2 = document.createElementNS(SVGNS, "tspan"); sp2.textContent = c[3];
+  t1.appendChild(sp); t1.appendChild(sp2); g.appendChild(t1);
+  g.addEventListener("click", function(){ selectState(c[0], true); });
+  g.addEventListener("keydown", function(e){ if (e.key==="Enter" || e.key===" "){ e.preventDefault(); selectState(c[0], true); } });
+  usMap.appendChild(g);
+});
+/* Territories: real island outlines as inset cards */
+var terrGrid = document.getElementById("terrGrid");
+[["GU","Guam"],["AS","American Samoa"],["MP","Northern Mariana Islands"],["VI","U.S. Virgin Islands"]].forEach(function(tc){
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "terr-card"; b.dataset.code = tc[0];
+  b.setAttribute("aria-label", tc[1]);
+  b.innerHTML = "<svg viewBox='0 0 120 64' aria-hidden='true'><path class='terr-shape' d='" + TERR_SHAPES[tc[0]] + "'/></svg><span class='tname'>" + tc[1] + "</span><span class='tcode'>" + tc[0] + "</span>";
+  b.addEventListener("click", function(){ selectState(tc[0], true); });
+  terrGrid.appendChild(b);
+});
+
+/* Directory */
+var directory = document.getElementById("directory");
+STATES.slice().sort(function(a,b){ return a[1] < b[1] ? -1 : 1; }).forEach(function(s){
+  var b = document.createElement("button");
+  b.type = "button"; b.innerHTML = "<small>" + s[0] + "</small> &nbsp;" + s[1];
+  b.addEventListener("click", function(){ selectState(s[0], true); });
+  directory.appendChild(b);
+});
+
+/* ============ DETAIL ============ */
+function selectState(code, scroll){
+  selected = code;
+  var marks = document.querySelectorAll(".state-path,.terr-card,.callout");
+  for (var i=0;i<marks.length;i++){ marks[i].classList.toggle("selected", marks[i].dataset.code===code); }
+  document.querySelectorAll(".state-label").forEach(function(l){ l.classList.toggle("on-dark", l.textContent===code); });
+  var s = null;
+  STATES.forEach(function(x){ if (x[0]===code) s = x; });
+  if (!s) return;
+  var isTN = code === "TN";
+  document.getElementById("detailBadge").textContent = isTN ? t("badgeVerified") : t("badgeStandard");
+  document.getElementById("detailH").textContent = stateName(s) + " — " + lineName();
+  document.getElementById("detailIntro").textContent = isTN ? t("detailIntroTN")
+    : stateName(s) + " " + t("detailIntroPC").replace("{line}", lineName());
+  var rn = document.getElementById("researchNote");
+  if (isTN){ rn.style.display = "none"; } else { rn.textContent = t("researchNote"); rn.style.display = "block"; }
+  var facts = [
+    [t("factLine"), lineName()],
+    [t("factStatus"), isTN ? t("factStatusTN") : t("factStatusGen")],
+    [t("factVendor"), isTN ? t("factVendorTN") : t("factVendorGen")]
+  ];
+  if (isTN && line === "pc"){
+    facts.splice(1,0,["Property / Casualty", lang==="es" ? "Dos exámenes separados · 68 preguntas puntuadas cada uno · ley de TN: 18 de 68" : "Two separate exams · 68 scored questions each · TN law: 18 of 68"]);
+  }
+  document.getElementById("factList").innerHTML = facts.map(function(f){
+    return "<li><b>" + f[0] + "</b><span>" + f[1] + "</span></li>";
+  }).join("");
+  var topics = isTN ? (lang==="es" ? TN_TOPICS_ES : TN_TOPICS_EN) : (lang==="es" ? GENERIC_TOPICS_ES : GENERIC_TOPICS_EN);
+  document.getElementById("checkList").innerHTML = topics.map(function(x){ return "<li>" + x + "</li>"; }).join("");
+  if (scroll){ document.getElementById("detailPanel").scrollIntoView({behavior:"smooth", block:"start"}); }
+}
+
+/* ============ MODULES / RESOURCES / PLAN / QUIZ ============ */
+function renderModules(){
+  var m = MODULES[line][lang];
+  document.getElementById("natH").textContent = m.title;
+  document.getElementById("natSub").textContent = m.sub;
+  document.getElementById("modules").innerHTML = m.items.map(function(it, i){
+    var lis = it[1].split("|").map(function(x){ return "<li>" + x + "</li>"; }).join("");
+    return "<div class='module'><div class='num'>" + (i+1) + "</div><h3>" + it[0] + "</h3><ul>" + lis + "</ul></div>";
+  }).join("");
+}
+function renderResources(){
+  document.getElementById("resourceGrid").innerHTML = RESOURCES.map(function(r){
+    return "<div class='res'><span class='tag'>" + r.tag[lang] + "</span><h3>" + r.name + "</h3><p>" + r[lang] + "</p><a href='" + r.url + "' target='_blank' rel='noopener'>" + t("visit") + "</a></div>";
+  }).join("");
+}
+function renderPlan(){
+  document.getElementById("planGrid").innerHTML = PLAN[lang].map(function(p){
+    return "<div class='module'><div class='num' style='font-size:1rem'>" + p[0] + "</div><h3>" + p[1] + "</h3><p class='muted' style='margin:6px 0 0;font-size:.94rem'>" + p[2] + "</p></div>";
+  }).join("");
+}
+function renderTnCheck(){
+  var topics = lang==="es" ? TN_TOPICS_ES : TN_TOPICS_EN;
+  document.getElementById("tnCheck").innerHTML = topics.map(function(x){ return "<li>" + x + "</li>"; }).join("");
+}
+function renderQuiz(){
+  document.getElementById("quiz").innerHTML = QUIZ.map(function(item, qi){
+    var q = item[lang];
+    var opts = q.opts.map(function(o, oi){
+      return "<label class='opt' data-q='" + qi + "'><input type='radio' name='q" + qi + "' value='" + oi + "'><span>" + o + "</span></label>";
+    }).join("");
+    return "<div class='quiz-q'><fieldset><legend>" + t("question") + " " + (qi+1) + ". " + q.q + "</legend>" + opts +
+      "<p class='feedback' id='fb" + qi + "'></p></fieldset></div>";
+  }).join("");
+  document.getElementById("scoreText").textContent = "";
+}
+function checkQuiz(){
+  var correct = 0;
+  QUIZ.forEach(function(item, qi){
+    var q = item[lang];
+    var picked = document.querySelector("input[name='q" + qi + "']:checked");
+    var labels = document.querySelectorAll(".opt[data-q='" + qi + "']");
+    labels.forEach(function(l, oi){
+      l.classList.toggle("correct", oi === q.a);
+      l.classList.toggle("wrong", picked && oi === parseInt(picked.value,10) && oi !== q.a);
+    });
+    var fb = document.getElementById("fb" + qi);
+    fb.textContent = q.why; fb.classList.add("show");
+    if (picked && parseInt(picked.value,10) === q.a) correct++;
+  });
+  document.getElementById("scoreText").textContent =
+    t("score").replace("{c}", correct).replace("{t}", QUIZ.length);
+}
+
+/* ============ I18N STATIC ============ */
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){ el.textContent = t(el.getAttribute("data-i18n")); });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-i18n-html")); });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-i18n-ph")); });
+  document.getElementById("langEN").setAttribute("aria-pressed", lang==="en");
+  document.getElementById("langES").setAttribute("aria-pressed", lang==="es");
+  renderModules(); renderResources(); renderPlan(); renderTnCheck(); renderQuiz(); selectState(selected, false);
+}
+
+/* ============ CONTROLS ============ */
+document.getElementById("langEN").addEventListener("click", function(){ lang="en"; applyLang(); });
+document.getElementById("langES").addEventListener("click", function(){ lang="es"; applyLang(); });
+document.getElementById("linePC").addEventListener("click", function(){ line="pc"; syncLine(); });
+document.getElementById("lineLH").addEventListener("click", function(){ line="lh"; syncLine(); });
+function syncLine(){
+  document.getElementById("linePC").setAttribute("aria-pressed", line==="pc");
+  document.getElementById("lineLH").setAttribute("aria-pressed", line==="lh");
+  renderModules(); selectState(selected, false);
+}
+document.getElementById("checkAll").addEventListener("click", checkQuiz);
+function doSearch(){
+  var v = document.getElementById("stateSearch").value.trim().toLowerCase();
+  if (!v) return;
+  for (var i=0;i<STATES.length;i++){
+    if (STATES[i][1].toLowerCase() === v || STATES[i][0].toLowerCase() === v){ selectState(STATES[i][0], true); return; }
+  }
+  for (var j=0;j<STATES.length;j++){
+    if (STATES[j][1].toLowerCase().indexOf(v) === 0){ selectState(STATES[j][0], true); return; }
+  }
+}
+document.getElementById("searchGo").addEventListener("click", doSearch);
+document.getElementById("stateSearch").addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); doSearch(); } });
+
+applyLang();
+</script>
+</body>
+</html>

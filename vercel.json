@@ -4,5 +4,23 @@
       "path": "/api/reminders/send",
       "schedule": "0 12 * * *"
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/insurance-exam",
+      "destination": "/insurance-exam/index.html"
+    },
+    {
+      "source": "/insurance-exam/:slug",
+      "destination": "/insurance-exam/:slug/index.html"
+    },
+    {
+      "source": "/es/examen-de-seguros",
+      "destination": "/es/examen-de-seguros/index.html"
+    },
+    {
+      "source": "/es/examen-de-seguros/:slug",
+      "destination": "/es/examen-de-seguros/:slug/index.html"
+    }
   ]
 }
